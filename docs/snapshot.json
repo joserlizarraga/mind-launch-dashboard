@@ -1,0 +1,1376 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-01",
+  "version": "2026.12.01",
+  "maintainer": "José Ramón Lizárraga",
+  "audience": "Public summary",
+  "currentPhase": "Final UCOP review and launch planning",
+  "summary": "Academic Council approval is complete. Final UCOP review is pending, while BSE and campus partners begin coordinating launch logistics.",
+  "intake": {
+    "label": "Spring 2028",
+    "status": "Under exploration",
+    "note": "The first admit term and application calendar are not yet confirmed."
+  },
+  "approvals": [
+    {
+      "title": "Campus review",
+      "status": "Confirmed",
+      "note": "Completed before systemwide review.",
+      "sourceIds": [
+        "history",
+        "admissions"
+      ]
+    },
+    {
+      "title": "CCGA",
+      "status": "Confirmed",
+      "note": "Approval reported November 10, 2026.",
+      "sourceIds": [
+        "ccga"
+      ]
+    },
+    {
+      "title": "Academic Council",
+      "status": "Confirmed",
+      "note": "Approval confirmed in the December 1 update.",
+      "sourceIds": [
+        "coordination"
+      ]
+    },
+    {
+      "title": "UCOP final review",
+      "status": "Pending approval",
+      "note": "Provost and president; new year estimate.",
+      "sourceIds": [
+        "coordination"
+      ]
+    }
+  ],
+  "focusIds": [
+    "program-meeting",
+    "program-fee-cycle",
+    "program-curriculum"
+  ],
+  "decisions": [
+    {
+      "id": "first-term",
+      "title": "First admit term and admissions calendar",
+      "detail": "Determine whether Spring 2028 is the first intake, obtain the required campus approval, and then agree on the application calendar.",
+      "owner": "BSE and Graduate Division",
+      "timing": "Before application activation",
+      "sourceIds": [
+        "admissions",
+        "coordination"
+      ]
+    },
+    {
+      "id": "fees",
+      "title": "Fee proposal cycle and submission dates",
+      "detail": "Confirm the AY 2027–28 submission route and both campus and UCOP deadlines for a possible Spring 2028 start.",
+      "owner": "BSE and Budget Office",
+      "timing": "Confirm promptly",
+      "sourceIds": [
+        "coordination",
+        "checklist"
+      ]
+    },
+    {
+      "id": "faculty",
+      "title": "Faculty contributions and curriculum sessions",
+      "detail": "Confirm outreach, participation arrangements, and the proposed January collective design sessions. Invitations and working plans do not establish teaching appointments.",
+      "owner": "BSE leadership and academic planning team",
+      "timing": "December preparation",
+      "sourceIds": [
+        "curriculum"
+      ]
+    },
+    {
+      "id": "pathways",
+      "title": "Enrollment pattern and course availability",
+      "detail": "Agree on which enrollment pathways open with the first cohort and validate the sequence against course availability and financial aid requirements.",
+      "owner": "BSE, Graduate Division, and FASO",
+      "timing": "Before scheduling and recruitment",
+      "sourceIds": [
+        "curriculum",
+        "admissions"
+      ]
+    }
+  ],
+  "workstreams": [
+    {
+      "title": "Approvals and governance",
+      "status": "Pending approval",
+      "detail": "Systemwide Senate approval is complete. Final UCOP review and approval of any spring first admit term remain open.",
+      "next": "Track the approval notice and the first-term decision.",
+      "sourceIds": [
+        "coordination",
+        "admissions"
+      ]
+    },
+    {
+      "title": "Curriculum and faculty",
+      "status": "Proposed",
+      "detail": "Updated curriculum materials provide outcomes, a course map, and ways for faculty to contribute.",
+      "next": "Prepare January design conversations and confirm participation.",
+      "sourceIds": [
+        "curriculum"
+      ]
+    },
+    {
+      "title": "Systems and admissions",
+      "status": "Underway",
+      "detail": "Registrar and Graduate Division partners have been brought into launch coordination.",
+      "next": "Agree on setup steps, dependencies, and the application calendar.",
+      "sourceIds": [
+        "coordination"
+      ]
+    },
+    {
+      "title": "Fees and financial aid",
+      "status": "Underway",
+      "detail": "The initial FASO questionnaire is documented. Fee-cycle timing and updated enrollment assumptions need coordination.",
+      "next": "Confirm the budget calendar and reconnect with FASO.",
+      "sourceIds": [
+        "faso",
+        "coordination"
+      ]
+    },
+    {
+      "title": "Staffing and student support",
+      "status": "To confirm",
+      "detail": "The campus checklist identifies staffing, advising, handbook, and onboarding requirements.",
+      "next": "Establish accountable owners and check existing coverage.",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "title": "Communications and recruitment",
+      "status": "To confirm",
+      "detail": "Recruitment preparation needs to follow the confirmed intake, fee information, and admissions schedule.",
+      "next": "Refresh the earlier launch plan around the agreed calendar.",
+      "sourceIds": [
+        "legacy-plan",
+        "admissions",
+        "coordination"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "proposal-development",
+      "when": "2025",
+      "title": "Proposal development and consultation",
+      "detail": "Program design, market research, and campus consultation establish the proposal.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "campus",
+      "when": "By April 2026",
+      "title": "Campus review completed",
+      "detail": "The spring status report records campus approvals and transition to systemwide review.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "screening",
+      "when": "April 2026, reported later",
+      "title": "Accreditation screening submitted",
+      "detail": "BSE later reported screening submission; Graduate Division acknowledged completion in September. This is a screening milestone.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "screening"
+      ]
+    },
+    {
+      "id": "checklist",
+      "when": "September 11, 2026",
+      "title": "Campus launch checklist shared",
+      "detail": "The checklist broadens planning across courses, staffing, systems, admissions, fees, and student support.",
+      "area": "Operations",
+      "state": "Completed",
+      "sourceIds": [
+        "admissions",
+        "checklist"
+      ]
+    },
+    {
+      "id": "spring-path",
+      "when": "September 22, 2026",
+      "title": "A spring first intake explored",
+      "detail": "Graduate Division reports admissions openness to Spring 2028, subject to approvals and operational planning.",
+      "area": "Operations",
+      "state": "Completed",
+      "sourceIds": [
+        "admissions"
+      ]
+    },
+    {
+      "id": "faso",
+      "when": "September 23, 2026",
+      "title": "Financial aid coordination initiated",
+      "detail": "The questionnaire receipt and FASO response document the initial step. Further review continues.",
+      "area": "Operations",
+      "state": "Completed",
+      "sourceIds": [
+        "faso"
+      ]
+    },
+    {
+      "id": "space",
+      "when": "September 23–25, 2026",
+      "title": "Space Planning contacted",
+      "detail": "Initial outreach and a response are documented. Consultation completion remains to be confirmed.",
+      "area": "Operations",
+      "state": "Completed",
+      "sourceIds": [
+        "space"
+      ]
+    },
+    {
+      "id": "revision4",
+      "when": "October 2026",
+      "title": "Revision 4 proposal in the working record",
+      "detail": "The revised proposal provides the current program reference for implementation planning.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "proposal"
+      ]
+    },
+    {
+      "id": "ccga",
+      "when": "November 10, 2026 report",
+      "title": "CCGA approval confirmed",
+      "detail": "The update reports a vote and approval in the preceding week. The exact vote date is not assigned here.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "ccga"
+      ]
+    },
+    {
+      "id": "curriculum",
+      "when": "November 24, 2026",
+      "title": "Curriculum participation plan revised",
+      "detail": "The working plan expands faculty contribution options and proposes January group work, cluster presentations, and co-teaching exploration.",
+      "area": "Curriculum",
+      "state": "Completed",
+      "sourceIds": [
+        "curriculum"
+      ]
+    },
+    {
+      "id": "council",
+      "when": "Confirmed by December 1, 2026",
+      "title": "Academic Council approval complete",
+      "detail": "The December update confirms approval and the remaining provost and presidential review.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "coordination"
+      ]
+    },
+    {
+      "id": "coordination",
+      "when": "December 1, 2026",
+      "title": "Launch logistics coordination begins",
+      "detail": "BSE, NAV-B, Registrar, Graduate Division, and FASO are brought into a shared planning conversation.",
+      "area": "Operations",
+      "state": "Completed",
+      "sourceIds": [
+        "coordination"
+      ]
+    },
+    {
+      "id": "meeting",
+      "when": "December 2026, requested",
+      "title": "Convene a launch planning meeting",
+      "detail": "Agree on the information needed, immediate tasks, responsible owners, and which activities can proceed before final approval.",
+      "area": "Operations",
+      "state": "Planned",
+      "sourceIds": [
+        "coordination"
+      ]
+    },
+    {
+      "id": "faculty-session",
+      "when": "January 2027, proposed",
+      "title": "Review program outcomes and curriculum sequence",
+      "detail": "Proposed faculty sessions and cluster presentations would refine the map and identify contributions. No meeting dates are confirmed.",
+      "area": "Curriculum",
+      "state": "Planned",
+      "sourceIds": [
+        "curriculum"
+      ]
+    },
+    {
+      "id": "ucop",
+      "when": "New year 2027, estimate",
+      "title": "Receive final UCOP decision",
+      "detail": "The December update anticipates a few months for this step. The date remains an estimate.",
+      "area": "Approvals",
+      "state": "Planned",
+      "sourceIds": [
+        "coordination"
+      ]
+    },
+    {
+      "id": "spring-design",
+      "when": "Spring 2027, proposed",
+      "title": "Refine course briefs and the curriculum package",
+      "detail": "The working plan proposes targeted consultations, concentration coverage review, and a late-spring coherence review.",
+      "area": "Curriculum",
+      "state": "Planned",
+      "sourceIds": [
+        "curriculum"
+      ]
+    },
+    {
+      "id": "fees",
+      "when": "Spring 2027, deadline to confirm",
+      "title": "Work through the initial fee proposal cycle",
+      "detail": "Confirm exact campus and UCOP submission dates for the AY 2027–28 cycle with the Budget Office.",
+      "area": "Operations",
+      "state": "Planned",
+      "sourceIds": [
+        "coordination",
+        "checklist"
+      ]
+    },
+    {
+      "id": "development",
+      "when": "Summer 2027, planning assumption",
+      "title": "Develop priority courses and modules",
+      "detail": "Development depends on the agreed curriculum, instructional support, staffing, and confirmed first intake.",
+      "area": "Curriculum",
+      "state": "Planned",
+      "sourceIds": [
+        "curriculum"
+      ]
+    },
+    {
+      "id": "readiness",
+      "when": "Before the first cohort",
+      "title": "Complete operational readiness tasks",
+      "detail": "Systems, admissions, course approvals, advising, and student support follow the campus checklist and the confirmed calendar.",
+      "area": "Operations",
+      "state": "Planned",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "intake",
+      "when": "Spring 2028, under exploration",
+      "title": "Possible first intake",
+      "detail": "Requires remaining approvals, Graduate Council approval of a spring first admit term, and a feasible admissions and course schedule.",
+      "area": "Operations",
+      "state": "Planned",
+      "sourceIds": [
+        "admissions",
+        "coordination"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Michelle D. Young",
+      "role": "BSE leadership",
+      "focus": "Executive direction and school-level launch decisions.",
+      "group": "BSE",
+      "assignment": "Leadership role"
+    },
+    {
+      "name": "Glynda Hull",
+      "role": "Academic planning",
+      "focus": "Curriculum, faculty engagement, and academic program development.",
+      "group": "BSE",
+      "assignment": "Current planning role"
+    },
+    {
+      "name": "José Ramón Lizárraga",
+      "role": "BSE coordination",
+      "focus": "Coordinate working materials, campus planning, and dashboard updates.",
+      "group": "BSE",
+      "assignment": "Current coordination role"
+    },
+    {
+      "name": "Chris Stawski",
+      "role": "NAV-B",
+      "focus": "Approval updates and connection to launch planning partners.",
+      "group": "Campus partners",
+      "assignment": "Current coordination contact"
+    },
+    {
+      "name": "Hannah Bloom",
+      "role": "Graduate Division",
+      "focus": "Launch checklist, policy coordination, and first-term planning.",
+      "group": "Campus partners",
+      "assignment": "Current coordination contact"
+    },
+    {
+      "name": "Shelley Kim",
+      "role": "Graduate admissions",
+      "focus": "Admissions feasibility and application calendar.",
+      "group": "Campus partners",
+      "assignment": "Current coordination contact"
+    },
+    {
+      "name": "Doug Au",
+      "role": "Office of the Registrar",
+      "focus": "Program systems setup and cross-office coordination.",
+      "group": "Campus partners",
+      "assignment": "Current coordination contact"
+    },
+    {
+      "name": "Krystina Lui",
+      "role": "Financial Aid and Scholarships Office",
+      "focus": "Financial aid review and enrollment-pattern coordination.",
+      "group": "Campus partners",
+      "assignment": "Added to the launch thread"
+    },
+    {
+      "name": "Jeret Lemontt",
+      "role": "Launch coordination partner",
+      "focus": "Included in the campus planning thread; task ownership to confirm at kickoff.",
+      "group": "Campus partners",
+      "assignment": "Scope to confirm"
+    },
+    {
+      "name": "Susan Cass",
+      "role": "Launch coordination partner",
+      "focus": "Included for launch and systems planning; specific responsibilities to confirm.",
+      "group": "Campus partners",
+      "assignment": "Scope to confirm"
+    },
+    {
+      "name": "Justin Selph",
+      "role": "Launch coordination partner",
+      "focus": "Included in the campus planning thread; specific responsibilities to confirm.",
+      "group": "Campus partners",
+      "assignment": "Scope to confirm"
+    },
+    {
+      "name": "Thomas Baza",
+      "role": "Budget Office consultation",
+      "focus": "Recommended contact for the fee proposal cycle and deadlines.",
+      "group": "Additional consultation",
+      "assignment": "Recommended consultation"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "campus-02",
+      "origin": "Campus checklist",
+      "title": "Seek course approval from the Committee on Courses of Instruction (COCI)",
+      "area": "Courses",
+      "partner": "Academic Senate - COCI",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "COCI strongly recommends that units begin the process of creating new courses at least one year prior to the first semester being offered. For programs creating new subject codes, this may need to be even further in advance.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-03",
+      "origin": "Campus checklist",
+      "title": "Hire Graduate Student Affairs Officer (GSAO)",
+      "area": "Administration",
+      "partner": "BSE / campus partner to confirm",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "GSAOs are necessary for launching programs, especially to oversee the first admissions cycle (and thereafter), manage funding and enrollment matters, etc. Prior to student on-boarding, the GSAO may be a part-time position, but it is necessary to have consistent staff presence before the application launches.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-04",
+      "origin": "Campus checklist",
+      "title": "Update FASO with any changes",
+      "area": "Funding",
+      "partner": "Financial Aid and Scholarships Office (FASO)",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "Underway",
+      "owner": "To confirm",
+      "detail": "Update FASO with any changes (e.g. to fees, program structure, budget, etc.) after program has received approval. It is important to keep FASO updated in regards to any changes to student fees or enrollment patterns in order to ensure timely and accurate aid disbursement.",
+      "update": "Financial aid coordination has begun. The initial questionnaire is documented; updated launch details and subsequent review remain open.",
+      "next": "Confirm the enrollment pattern and first-term assumptions with FASO.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist",
+        "coordination"
+      ]
+    },
+    {
+      "id": "campus-05",
+      "origin": "Campus checklist",
+      "title": "Meet with the Office of the Registrar",
+      "area": "Systems",
+      "partner": "Office of the Registrar",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "Underway",
+      "owner": "To confirm",
+      "detail": "Reach out to the Office of the Registrar to schedule a meeting to set up your program in the system. This meeting will include other key partners, such as Veterans Benefits and FASO.",
+      "update": "Registrar partners are included in launch coordination. The planning meeting has been requested; a completed systems meeting is not established.",
+      "next": "Arrange systems planning with Registrar, Graduate Division, and FASO.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist",
+        "coordination"
+      ]
+    },
+    {
+      "id": "campus-06",
+      "origin": "Campus checklist",
+      "title": "Review admissions information",
+      "area": "Admissions",
+      "partner": "Graduate Division - Admissions",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Review resources on Admissions Dashboard, including Admissions Handbook and Admissions Policy (see Policies and Procedures tab of this spreadsheet).",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-07",
+      "origin": "Campus checklist",
+      "title": "Slate application system set-up",
+      "area": "Admissions",
+      "partner": "Graduate Division - Admissions",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Complete FERPA training in UC Learning Center, Slate trainings, and request Slate access for GSAO.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-08",
+      "origin": "Campus checklist",
+      "title": "Meet with Graduate Division Admissions team",
+      "area": "Admissions",
+      "partner": "Graduate Division - Admissions",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "Underway",
+      "owner": "To confirm",
+      "detail": "Reach out to the admissions team to discuss the admissions process and program application.",
+      "update": "Admissions partners are included in launch coordination. The application timeline and setup meeting remain to be agreed.",
+      "next": "Agree on the first admit term and the application setup calendar.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist",
+        "coordination"
+      ]
+    },
+    {
+      "id": "campus-09",
+      "origin": "Campus checklist",
+      "title": "Set up graduate application in Slate",
+      "area": "Admissions",
+      "partner": "Graduate Division - Admissions",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Review graduate application, and draft program-specific questions for the application. The application will open in mid-September for most programs.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-10",
+      "origin": "Campus checklist",
+      "title": "Submit program details for posting in Catalog (previously Academic Guide)",
+      "area": "Systems",
+      "partner": "Office of the Registrar",
+      "phase": "After approval",
+      "timing": "Once proposal is approved",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "The Office of the Registrar will work with programs to create the program page for the Catalog after submission of \"New Page\" form.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-12",
+      "origin": "Campus checklist",
+      "title": "Set up veterans benefits structure",
+      "area": "Enrollment",
+      "partner": "Veteran Services",
+      "phase": "About one year before start",
+      "timing": "Once program is in Academic Guide",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "The Veteran Services Office can assist in getting your program approved for VA benefits for students. Due to the timeline of setting up VA benefits, it is likely your program will not be approved for these benefits in its first year.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "The program must first appear in the Catalog / Academic Guide.",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-13",
+      "origin": "Campus checklist",
+      "title": "Submit annual fee proposal",
+      "area": "Funding",
+      "partner": "Financial Planning and Analysis (FP&A)",
+      "phase": "About one year before start",
+      "timing": "Late fall semester",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Each fall, FP&A will send programs the SSGPDP Fee Proposal Template for programs to submit their fee proposals for the following academic year. The first template is due the year before students matriculate and every year thereafter. SSGPDPs must solicit feedback from students and faculty at least every two years as part of the annual fee submission (you will also see this item listed in the \"Annually\" section below).",
+      "update": "The December 1 update flags the AY 2027–28 fee cycle for a possible Spring 2028 start. A Spring 2027 UCOP deadline was suggested, not confirmed.",
+      "next": "Confirm campus and UCOP submission deadlines with the Budget Office before assigning a due date.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist",
+        "coordination"
+      ]
+    },
+    {
+      "id": "campus-14",
+      "origin": "Campus checklist",
+      "title": "Statement of Intent to Register (SIR) deposit set-up [IF APPLICABLE]",
+      "area": "Funding",
+      "partner": "Financial Planning and Analysis",
+      "phase": "About one year before start",
+      "timing": "Summer - 1 year before program start",
+      "status": "Conditional",
+      "owner": "To confirm",
+      "detail": "For programs wanting to charge, increase, or decrease an SIR deposit. FP&A will send out a call for deposit proposals in the summer and they are due in early fall.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-15",
+      "origin": "Campus checklist",
+      "title": "Website set-up",
+      "area": "Communication",
+      "partner": "BSE / campus partner to confirm",
+      "phase": "About one year before start",
+      "timing": "Once proposal is approved",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Create and update your program's website with key information, including the program description, application requirements, fees, and more.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-16",
+      "origin": "Campus checklist",
+      "title": "Enrolling students in SHIP for summer-start [IF APPLICABLE]",
+      "area": "Health Insurance",
+      "partner": "University Health Services (UHS)",
+      "phase": "About one year before start",
+      "timing": "At least eight months before program start",
+      "status": "Conditional",
+      "owner": "To confirm",
+      "detail": "Contact UHS if your program starts during the summer term (before Aug 1). They will need your program and account codes to set up SHIP. Students will be automatically enrolled in SHIP with the option to waive.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-18",
+      "origin": "Campus checklist",
+      "title": "Master's exit survey set-up",
+      "area": "Data",
+      "partner": "Graduate Division - Institutional Research",
+      "phase": "Before the first cohort",
+      "timing": "Semester before first cohort matriculates",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Students will be asked to complete this survey in the semester in which they are expected to graduate.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-19",
+      "origin": "Campus checklist",
+      "title": "Set up Academic Progress Report (APR) in Campus Solutions",
+      "area": "Systems",
+      "partner": "Graduate Division - Institutional Research",
+      "phase": "Before the first cohort",
+      "timing": "Semester/summer before first cohort matriculates (must happen AFTER meeting with OR)",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Reach out to Graduate Division to set up APR with all degree requirements.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "The Registrar systems meeting must happen before APR setup.",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-20",
+      "origin": "Campus checklist",
+      "title": "Check in with the Berkeley International Office",
+      "area": "Policies",
+      "partner": "Berkeley International Office (BIO)",
+      "phase": "Before the first cohort",
+      "timing": "Before first cohort matriculates",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "If your program has international students, and especially if there is an internship component.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-21",
+      "origin": "Campus checklist",
+      "title": "Submit advisor assignments to SIS",
+      "area": "Administration",
+      "partner": "BSE / campus partner to confirm",
+      "phase": "Before the first cohort",
+      "timing": "Before first cohort matriculates",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Identify GSAO(s) and senate faculty to serve as Head Graduate Advisor (HGA) and Equity Advisor; HGA must be different from program or unit chair.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-22",
+      "origin": "Campus checklist",
+      "title": "Create program handbook",
+      "area": "Policies",
+      "partner": "Graduate Division - Student Services",
+      "phase": "Before the first cohort",
+      "timing": "Before first cohort matriculates",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Use template to create program handbook or add a section to departmental handbook. Each Graduate Division unit can advise on relevant areas.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-23",
+      "origin": "Campus checklist",
+      "title": "Meet with Graduate Division Degrees Office advisor",
+      "area": "Policies",
+      "partner": "Graduate Division - Degrees Office",
+      "phase": "Before the first cohort",
+      "timing": "After SIR deadline",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Set up a meeting to discuss program, processes, and policies.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "Follows the Statement of Intent to Register deadline.",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-24",
+      "origin": "Campus checklist",
+      "title": "Identify program funding advisor",
+      "area": "Funding",
+      "partner": "Graduate Division - Funding Office",
+      "phase": "Before the first cohort",
+      "timing": "After SIR deadline",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Your contact for any funding-related inquiries.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "Follows the Statement of Intent to Register deadline.",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-26",
+      "origin": "Campus checklist",
+      "title": "Entry Survey & Graduate Student Experience Survey orientation",
+      "area": "Data",
+      "partner": "Graduate Division - Institutional Research",
+      "phase": "Once the program starts",
+      "timing": "During first year of program",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Meet with Madeline to discuss regular Graduate Division surveys (administration timeline, questions, how to access data).",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-28",
+      "origin": "Campus checklist",
+      "title": "Evaluation of Applicants Policy",
+      "area": "Admissions",
+      "partner": "Graduate Division - Admissions",
+      "phase": "Annual tasks",
+      "timing": "Annually, before application opens",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Prepare to submit the Evaluation of Applicants Policy, which includes the program's mission statement, list of admissions committee members, Prop 209 and conflict of interest attestations, and program's evaluation rubric.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-29",
+      "origin": "Campus checklist",
+      "title": "Submit annual fee proposal",
+      "area": "Funding",
+      "partner": "Financial Planning and Analysis",
+      "phase": "Annual tasks",
+      "timing": "Late fall semester",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Each fall, FP&A will send programs the SSGPDP Fee Proposal Template for programs to submit their fee proposals for the following academic year.  SSGPDPs must solicit feedback from students and faculty at least every two years as part of the annual fee submission.",
+      "update": "Recurring annual fee task. The initial fee proposal is tracked separately; this is not a second initial submission.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-30",
+      "origin": "Campus checklist",
+      "title": "Submit annual Regents Budget Table 4 template",
+      "area": "Funding",
+      "partner": "Financial Planning and Analysis",
+      "phase": "Annual tasks",
+      "timing": "Late summer/early fall semester",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Annually, towards the end of summer, beginning after the first year of the program, FP&A will provide programs with the Table 4 submission template, which documents faculty FTE in your SSGPDPs. Submissions are due in early fall, typically three weeks following the call for proposals.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-32",
+      "origin": "Campus checklist",
+      "title": "Access Observable database",
+      "area": "Data",
+      "partner": "Graduate Division - Institutional Research",
+      "phase": "As needed",
+      "timing": "As needed, once the program has launched and data is available",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Request access to Observable to see student data for your program.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-33",
+      "origin": "Campus checklist",
+      "title": "Review Guide to Graduate Policy",
+      "area": "Policy",
+      "partner": "Academic Affairs - Graduate Division",
+      "phase": "As needed",
+      "timing": "As needed",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Familiarize yourself with policies pertaining to master's programs and graduate students. See \"Policies and Procedures\" tab in this document.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-34",
+      "origin": "Campus checklist",
+      "title": "Review Graduate Division Resources and Forms [new GSAOs]",
+      "area": "Policy",
+      "partner": "Graduate Division - General",
+      "phase": "As needed",
+      "timing": "As needed",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "For new GSAOs - miscellaneous forms that may be useful when working with graduate students.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-35",
+      "origin": "Campus checklist",
+      "title": "Subscribe to GSAO listserv [new GSAOs]",
+      "area": "Communication",
+      "partner": "Graduate Division - Student Services",
+      "phase": "As needed",
+      "timing": "After joining program as a new GSAO",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "For new GSAOs - the GSAO listserv is for all communications related to graduate programs.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-36",
+      "origin": "Campus checklist",
+      "title": "Subscribe to International Student Updates Listserv",
+      "area": "Communication",
+      "partner": "Berkeley International Office",
+      "phase": "As needed",
+      "timing": "After joining program as a new GSAO or director",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Receive updates relevant to supporting international students.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-37",
+      "origin": "Campus checklist",
+      "title": "Join SSGPDP Staff Community meetings",
+      "area": "Communication",
+      "partner": "SSGPDP Staff Community",
+      "phase": "As needed",
+      "timing": "After joining program as a new GSAO or director",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "Monthly meetings for GSAOs and directors involved in managing SSGPDPs.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-38",
+      "origin": "Campus checklist",
+      "title": "Learn to use SIS [new GSAOs]",
+      "area": "Systems",
+      "partner": "Student Information Systems (SIS)",
+      "phase": "As needed",
+      "timing": "As needed",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "For new GSAOs - familiarize yourself with Cal Central and SIS functionalities. This is also where you can request SIS access.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-39",
+      "origin": "Campus checklist",
+      "title": "Familiarize yourself with the funding information on the GradDashboard [IF APPLICABLE]",
+      "area": "Funding",
+      "partner": "Graduate Division - Funding Office",
+      "phase": "As needed",
+      "timing": "As needed",
+      "status": "Conditional",
+      "owner": "To confirm",
+      "detail": "If your program offers funding to students, including in the form of employment or financial support, please read the funding information on the GradDashboard. In addition, your program will need to issue funding offer letters to all students receiving funding. The fellowships handbook also includes some general information about fellowships and award processing, and useful SIS queries.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-40",
+      "origin": "Campus checklist",
+      "title": "Familiarize yourself with the academic appointments information on the GradDashboard [IF APPLICABLE]",
+      "area": "Policy",
+      "partner": "Graduate Division - Academic Appointments",
+      "phase": "As needed",
+      "timing": "As needed",
+      "status": "Conditional",
+      "owner": "To confirm",
+      "detail": "If your program expects to employ Academic Student Employees (Graduate Student Instructors, Graduate Student Researchers, Readers, and Tutors), and/or if your students might serve as Academic Student Employees in other programs, please read the Graduate Students Academic Appointments Handbook and consult with the Director of Graduate Academic Appointments.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-41",
+      "origin": "Campus checklist",
+      "title": "GSAO onboarding [new GSAOs]",
+      "area": "Communication",
+      "partner": "GSAO Coordinating Committee",
+      "phase": "As needed",
+      "timing": "After joining program as a new GSAO",
+      "status": "To confirm",
+      "owner": "To confirm",
+      "detail": "For new GSAOs - the GSAO Coordinating Committee has onboarding resources and trainings for new GSAOs accessible through their website and the Grad Dashboard.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "campus-42",
+      "origin": "Campus checklist",
+      "title": "Opt into course evaluations [OPTIONAL]",
+      "area": "Courses",
+      "partner": "Research, Teaching, & Learning",
+      "phase": "As needed",
+      "timing": "As needed",
+      "status": "Conditional",
+      "owner": "To confirm",
+      "detail": "For programs that would like instructors and courses to be evaluated by their students.",
+      "update": "Current MInD completion status needs confirmation. This entry comes from the campus checklist.",
+      "next": "Confirm applicability, accountable owner, and timing at the launch planning meeting.",
+      "dependency": "",
+      "sourceIds": [
+        "checklist"
+      ]
+    },
+    {
+      "id": "program-ucop",
+      "origin": "Program priorities",
+      "title": "Confirm final UCOP approval",
+      "area": "Approvals",
+      "partner": "UCOP; BSE and NAV-B follow-up",
+      "phase": "Current planning",
+      "timing": "New year 2027 estimate",
+      "status": "Pending approval",
+      "owner": "UCOP; BSE and NAV-B follow-up",
+      "detail": "Await formal provost and presidential approval. The current estimate is not a promised approval date.",
+      "update": "Await formal provost and presidential approval. The current estimate is not a promised approval date.",
+      "next": "Obtain the final approval notice and update the program record.",
+      "dependency": "",
+      "sourceIds": [
+        "coordination"
+      ]
+    },
+    {
+      "id": "program-spring",
+      "origin": "Program priorities",
+      "title": "Confirm the first admit term",
+      "area": "Admissions",
+      "partner": "BSE and Graduate Division",
+      "phase": "Current planning",
+      "timing": "Before the application calendar is finalized",
+      "status": "Pending approval",
+      "owner": "BSE and Graduate Division",
+      "detail": "Spring 2028 is an explored option. Graduate Council approval of a spring first admit term is still needed.",
+      "update": "Spring 2028 is an explored option. Graduate Council approval of a spring first admit term is still needed.",
+      "next": "Agree on the term, validate the curriculum sequence, and establish the Graduate Council route.",
+      "dependency": "Final approval and campus confirmation govern activation and first-cohort dates.",
+      "sourceIds": [
+        "admissions",
+        "coordination",
+        "curriculum"
+      ]
+    },
+    {
+      "id": "program-meeting",
+      "origin": "Program priorities",
+      "title": "Convene launch planning partners",
+      "area": "Coordination",
+      "partner": "José, with BSE and campus partners",
+      "phase": "Current planning",
+      "timing": "Before winter break, requested",
+      "status": "Underway",
+      "owner": "José, with BSE and campus partners",
+      "detail": "A planning meeting has been requested. The meeting date and the full responsibility map remain to be agreed.",
+      "update": "A planning meeting has been requested. The meeting date and the full responsibility map remain to be agreed.",
+      "next": "Coordinate availability and circulate the current proposal, enrollment assumptions, and launch checklist.",
+      "dependency": "",
+      "sourceIds": [
+        "coordination"
+      ]
+    },
+    {
+      "id": "program-fee-cycle",
+      "origin": "Program priorities",
+      "title": "Confirm the initial fee proposal calendar",
+      "area": "Funding",
+      "partner": "BSE and Budget Office",
+      "phase": "Current planning",
+      "timing": "AY 2027–28 cycle; deadline to confirm",
+      "status": "To confirm",
+      "owner": "BSE and Budget Office",
+      "detail": "A possible Spring 2028 launch may require a fee proposal in the AY 2027–28 cycle. Exact campus and UCOP dates require confirmation.",
+      "update": "A possible Spring 2028 launch may require a fee proposal in the AY 2027–28 cycle. Exact campus and UCOP dates require confirmation.",
+      "next": "Consult the Budget Office and distinguish internal submission from UCOP review deadlines.",
+      "dependency": "",
+      "sourceIds": [
+        "coordination",
+        "checklist"
+      ]
+    },
+    {
+      "id": "program-curriculum",
+      "origin": "Program priorities",
+      "title": "Prepare the faculty curriculum design phase",
+      "area": "Curriculum",
+      "partner": "Glynda and José, with faculty contributors",
+      "phase": "Current planning",
+      "timing": "December preparation; January sessions proposed",
+      "status": "Proposed",
+      "owner": "Glynda and José, with faculty contributors",
+      "detail": "The November 24 working plan proposes January group work, broader faculty participation, cluster presentations, and possible co-teaching.",
+      "update": "The November 24 working plan proposes January group work, broader faculty participation, cluster presentations, and possible co-teaching.",
+      "next": "Confirm outreach and participation arrangements, then prepare outcomes, course briefs, and the curriculum map.",
+      "dependency": "",
+      "sourceIds": [
+        "curriculum"
+      ]
+    },
+    {
+      "id": "program-faso-form",
+      "origin": "Program priorities",
+      "title": "Submit the initial FASO questionnaire",
+      "area": "Funding",
+      "partner": "BSE",
+      "phase": "Current planning",
+      "timing": "September 23, 2026",
+      "status": "Confirmed",
+      "owner": "BSE",
+      "detail": "Submission is documented by a receipt and FASO follow-up. Further review of fees and enrollment structure remains open.",
+      "update": "Submission is documented by a receipt and FASO follow-up. Further review of fees and enrollment structure remains open.",
+      "next": "Keep FASO informed as the launch term and program structure are finalized.",
+      "dependency": "",
+      "sourceIds": [
+        "faso"
+      ]
+    },
+    {
+      "id": "program-wscuc",
+      "origin": "Program priorities",
+      "title": "Submit the WSCUC screening form",
+      "area": "Approvals",
+      "partner": "BSE",
+      "phase": "Current planning",
+      "timing": "April 2026, reported complete in September",
+      "status": "Confirmed",
+      "owner": "BSE",
+      "detail": "BSE reported completion of the screening form; Graduate Division acknowledged it. This entry covers screening submission only.",
+      "update": "BSE reported completion of the screening form; Graduate Division acknowledged it. This entry covers screening submission only.",
+      "next": "Confirm any subsequent accreditation or notification steps through the relevant campus process.",
+      "dependency": "",
+      "sourceIds": [
+        "screening"
+      ]
+    },
+    {
+      "id": "program-space",
+      "origin": "Program priorities",
+      "title": "Complete the Space Planning consultation",
+      "area": "Administration",
+      "partner": "BSE and Space Planning",
+      "phase": "Current planning",
+      "timing": "Consultation timing to confirm",
+      "status": "Underway",
+      "owner": "BSE and Space Planning",
+      "detail": "Outreach was sent on September 23 and Space Planning responded on September 25. The reviewed evidence does not confirm a completed consultation.",
+      "update": "Outreach was sent on September 23 and Space Planning responded on September 25. The reviewed evidence does not confirm a completed consultation.",
+      "next": "Confirm whether the consultation occurred and record any remaining space planning requirements.",
+      "dependency": "",
+      "sourceIds": [
+        "space"
+      ]
+    },
+    {
+      "id": "program-pathways",
+      "origin": "Program priorities",
+      "title": "Confirm enrollment pathways for the first cohort",
+      "area": "Curriculum",
+      "partner": "BSE, Graduate Division, and FASO",
+      "phase": "Current planning",
+      "timing": "Before admissions and course scheduling are finalized",
+      "status": "To confirm",
+      "owner": "BSE, Graduate Division, and FASO",
+      "detail": "The curriculum working plan carries forward full-time and part-time patterns. Opening both with the first cohort remains an operational decision.",
+      "update": "The curriculum working plan carries forward full-time and part-time patterns. Opening both with the first cohort remains an operational decision.",
+      "next": "Check course availability, a possible spring-entry summer workload, and financial aid implications.",
+      "dependency": "Final approval and campus confirmation govern activation and first-cohort dates.",
+      "sourceIds": [
+        "curriculum",
+        "admissions"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "coordination",
+      "title": "Launch coordination update",
+      "date": "December 1, 2026",
+      "kind": "Correspondence",
+      "note": "Academic Council approval, remaining UCOP review, and systems planning. Budget timing remains an estimate to confirm."
+    },
+    {
+      "id": "ccga",
+      "title": "CCGA approval update",
+      "date": "November 10, 2026",
+      "kind": "Correspondence",
+      "note": "Approval was reported on November 10 as having occurred the previous week; the exact vote date is not established here."
+    },
+    {
+      "id": "admissions",
+      "title": "Launch and admissions timing discussion",
+      "date": "September 11–22, 2026",
+      "kind": "Correspondence",
+      "note": "Spring 2028 was explored with Graduate Division. A spring first admit term needs Graduate Council approval; the application calendar remains open."
+    },
+    {
+      "id": "checklist",
+      "title": "Graduate Division launch checklist",
+      "date": "Master last modified August 25, 2026",
+      "kind": "Campus planning guide",
+      "note": "36 actionable entries retained. Timing is relative guidance, not a confirmed MInD calendar. Unchecked template boxes do not establish program status."
+    },
+    {
+      "id": "curriculum",
+      "title": "Curriculum and Faculty Participation",
+      "date": "Revised November 24, 2026",
+      "kind": "Working plan",
+      "note": "The most recent curriculum working plan proposes January collective design work, spring review, and summer development. Participation and teaching arrangements remain to be confirmed."
+    },
+    {
+      "id": "proposal",
+      "title": "Revision 4 CCGA proposal",
+      "date": "Last modified October 15, 2026",
+      "kind": "Program proposal",
+      "note": "Current proposal reference for program structure. Proposed leadership and instructional arrangements should be distinguished from completed appointments."
+    },
+    {
+      "id": "faso",
+      "title": "Financial aid questionnaire and follow-up",
+      "date": "September 23–30, 2026",
+      "kind": "Receipt and correspondence",
+      "note": "The questionnaire submission is documented. This does not establish final aid eligibility or completion of all subsequent FASO work."
+    },
+    {
+      "id": "space",
+      "title": "Space Planning check-in",
+      "date": "September 23–25, 2026",
+      "kind": "Correspondence",
+      "note": "Initial outreach and a response are documented. A completed consultation is not established by the reviewed thread."
+    },
+    {
+      "id": "screening",
+      "title": "Prelaunch screening follow-up",
+      "date": "September 14–22, 2026",
+      "kind": "Reported completion",
+      "note": "BSE reported that the WSCUC screening was submitted in April, and Graduate Division acknowledged completion. Screening submission does not establish final accreditation action."
+    },
+    {
+      "id": "history",
+      "title": "Project Status Report and Forward Plan",
+      "date": "April 29, 2026; file updated May 12",
+      "kind": "Historical working report",
+      "note": "Background for proposal development and campus review. Later correspondence governs the current approval and launch status."
+    },
+    {
+      "id": "legacy-plan",
+      "title": "Fall 2027 Launch Action Plan",
+      "date": "September 2026 working draft",
+      "kind": "Historical planning scenario",
+      "note": "Retained as planning history. Its Fall 2027 deadlines and enrollment assumptions are not current commitments."
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial public planning snapshot",
+      "detail": "Reflects the December 1 launch update, the campus checklist, and the most recent curriculum working plan."
+    }
+  ]
+}
