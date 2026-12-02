@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-01",
-  "version": "2026.12.01",
+  "reviewedAt": "2026-12-02",
+  "version": "2026.12.02",
   "maintainer": "José Ramón Lizárraga",
   "audience": "Public summary",
   "currentPhase": "Final UCOP review and launch planning",
-  "summary": "Academic Council approval is complete. Final UCOP review is pending, while BSE and campus partners begin coordinating launch logistics.",
+  "summary": "MInD planning builds on BSE faculty endorsement and unanimous Graduate Council approval. Academic Council approval is complete; final UCOP review remains pending as launch planning continues.",
   "intake": {
     "label": "Spring 2028",
     "status": "Under exploration",
@@ -13,18 +13,25 @@
   },
   "approvals": [
     {
-      "title": "Campus review",
+      "title": "BSE faculty",
       "status": "Confirmed",
-      "note": "Completed before systemwide review.",
+      "note": "February 25, 2026: 21 yes, 5 no, 1 abstention.",
       "sourceIds": [
-        "history",
-        "admissions"
+        "faculty-votes"
+      ]
+    },
+    {
+      "title": "Graduate Council",
+      "status": "Confirmed",
+      "note": "March 2, 2026: 15 in favor, 0 opposed.",
+      "sourceIds": [
+        "graduate-council"
       ]
     },
     {
       "title": "CCGA",
       "status": "Confirmed",
-      "note": "Approval reported November 10, 2026.",
+      "note": "Unanimous approval on November 4, 2026.",
       "sourceIds": [
         "ccga"
       ]
@@ -77,10 +84,11 @@
     {
       "id": "faculty",
       "title": "Faculty contributions and curriculum sessions",
-      "detail": "Confirm outreach, participation arrangements, and the proposed January collective design sessions. Invitations and working plans do not establish teaching appointments.",
+      "detail": "Confirm the initial faculty group and planning support, seek expressions of interest and availability before December 18, and schedule two 90-minute design sessions within January 21–February 4. Dates remain proposed; teaching assignments require separate agreement.",
       "owner": "BSE leadership and academic planning team",
-      "timing": "December preparation",
+      "timing": "December outreach; January 21–February 4 proposed",
       "sourceIds": [
+        "planning-dec2",
         "curriculum"
       ]
     },
@@ -100,9 +108,12 @@
     {
       "title": "Approvals and governance",
       "status": "Pending approval",
-      "detail": "Systemwide Senate approval is complete. Final UCOP review and approval of any spring first admit term remain open.",
+      "detail": "BSE faculty endorsed the revised proposal, Graduate Council approved it 15–0, and systemwide Senate approval is complete. Final UCOP review and approval of any spring first admit term remain open.",
       "next": "Track the approval notice and the first-term decision.",
       "sourceIds": [
+        "faculty-votes",
+        "graduate-council",
+        "ccga",
         "coordination",
         "admissions"
       ]
@@ -110,9 +121,10 @@
     {
       "title": "Curriculum and faculty",
       "status": "Proposed",
-      "detail": "Updated curriculum materials provide outcomes, a course map, and ways for faculty to contribute.",
-      "next": "Prepare January design conversations and confirm participation.",
+      "detail": "December is reserved for preparation and outreach. Two 90-minute faculty sessions are proposed for January 21–February 4 to review curriculum direction, course mapping, and contributions.",
+      "next": "Confirm planning support and invite the initial group to indicate interest and availability before December 18.",
       "sourceIds": [
+        "planning-dec2",
         "curriculum"
       ]
     },
@@ -169,14 +181,49 @@
       ]
     },
     {
-      "id": "campus",
-      "when": "By April 2026",
-      "title": "Campus review completed",
-      "detail": "The spring status report records campus approvals and transition to systemwide review.",
+      "id": "faculty-planning-vote",
+      "when": "September 17–18, 2025",
+      "title": "Faculty endorse continued program planning",
+      "detail": "The initial vote supported continuing MInD planning and advancing the proposal for campus review. The updated tally recorded in the campus Senate review packet was 21 in favor, 1 opposed, and 2 abstentions.",
       "area": "Approvals",
       "state": "Completed",
       "sourceIds": [
-        "history"
+        "faculty-votes"
+      ]
+    },
+    {
+      "id": "faculty-proposal-vote",
+      "when": "February 25, 2026",
+      "title": "BSE faculty endorse the revised proposal",
+      "detail": "The second faculty ballot closed with 21 yes votes, 5 no votes, and 1 abstention, for 27 votes total. Faculty support provides the basis for moving forward with program development and implementation planning.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "faculty-votes"
+      ]
+    },
+    {
+      "id": "graduate-council",
+      "when": "March 2, 2026",
+      "title": "Graduate Council approves the proposal 15–0",
+      "detail": "Graduate Council approved the proposal unanimously, with 15 in favor and 0 opposed, including its three student members. The March 4 chair’s letter forwarded the proposal for Divisional Council review.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "graduate-council"
+      ]
+    },
+    {
+      "id": "campus",
+      "when": "By April 2026",
+      "title": "Campus review completed before systemwide submission",
+      "detail": "Following faculty endorsement and Graduate Council approval, campus review was completed and the proposal moved to systemwide review in April.",
+      "area": "Approvals",
+      "state": "Completed",
+      "sourceIds": [
+        "history",
+        "faculty-votes",
+        "graduate-council"
       ]
     },
     {
@@ -248,9 +295,9 @@
     },
     {
       "id": "ccga",
-      "when": "November 10, 2026 report",
-      "title": "CCGA approval confirmed",
-      "detail": "The update reports a vote and approval in the preceding week. The exact vote date is not assigned here.",
+      "when": "November 4, 2026",
+      "title": "CCGA approves the proposal unanimously",
+      "detail": "CCGA approved the proposal unanimously at its November 4 meeting. The committee’s reviewer confirmed the vote and meeting date on November 10.",
       "area": "Approvals",
       "state": "Completed",
       "sourceIds": [
@@ -291,6 +338,30 @@
       ]
     },
     {
+      "id": "faculty-planning-dec2",
+      "when": "December 2, 2026",
+      "title": "Faculty planning approach refined",
+      "detail": "The planning discussion confirmed December preparation and outreach, with collective faculty design work proposed for January and early February. The initial group, planning support, and meeting dates still need confirmation.",
+      "area": "Curriculum",
+      "state": "Completed",
+      "sourceIds": [
+        "planning-dec2",
+        "curriculum"
+      ]
+    },
+    {
+      "id": "faculty-outreach",
+      "when": "By December 18, 2026, target",
+      "title": "Gather faculty interest and availability",
+      "detail": "Confirm the initial outreach group and planning support, then invite expressions of interest and availability before semester end. Prepare the curriculum packet and agendas for the two design sessions.",
+      "area": "Curriculum",
+      "state": "Planned",
+      "sourceIds": [
+        "planning-dec2",
+        "curriculum"
+      ]
+    },
+    {
       "id": "meeting",
       "when": "December 2026, requested",
       "title": "Convene a launch planning meeting",
@@ -303,12 +374,13 @@
     },
     {
       "id": "faculty-session",
-      "when": "January 2027, proposed",
-      "title": "Review program outcomes and curriculum sequence",
-      "detail": "Proposed faculty sessions and cluster presentations would refine the map and identify contributions. No meeting dates are confirmed.",
+      "when": "January 21–February 4, 2027, proposed",
+      "title": "Hold two faculty curriculum design sessions",
+      "detail": "Session 1: review program outcomes and curriculum direction. Session 2: map course connections, identify gaps, and explore contributions. Each session is planned for 90 minutes; exact dates depend on faculty availability. Cluster presentations remain part of broader outreach.",
       "area": "Curriculum",
       "state": "Planned",
       "sourceIds": [
+        "planning-dec2",
         "curriculum"
       ]
     },
@@ -1202,14 +1274,15 @@
       "area": "Curriculum",
       "partner": "Glynda and José, with faculty contributors",
       "phase": "Current planning",
-      "timing": "December preparation; January sessions proposed",
+      "timing": "December outreach; January 21–February 4 sessions proposed",
       "status": "Proposed",
       "owner": "Glynda and José, with faculty contributors",
-      "detail": "The November 24 working plan proposes January group work, broader faculty participation, cluster presentations, and possible co-teaching.",
-      "update": "The November 24 working plan proposes January group work, broader faculty participation, cluster presentations, and possible co-teaching.",
-      "next": "Confirm outreach and participation arrangements, then prepare outcomes, course briefs, and the curriculum map.",
-      "dependency": "",
+      "detail": "The curriculum working plan proposes two 90-minute sessions, broader faculty participation, cluster presentations, and possible co-teaching. The December 2 discussion moves collective work to January and early February.",
+      "update": "December faculty convening is deferred. Seek interest and availability before December 18 for two 90-minute sessions within January 21–February 4. Planning support and exact meeting dates remain to be confirmed.",
+      "next": "Confirm the outreach group and planning support with BSE leadership, circulate an availability poll, and prepare outcomes, course briefs, the curriculum map, and session agendas.",
+      "dependency": "Confirm planning funds before including compensation terms in invitations. Faculty interest does not establish a teaching assignment.",
       "sourceIds": [
+        "planning-dec2",
         "curriculum"
       ]
     },
@@ -1296,11 +1369,32 @@
       "note": "Academic Council approval, remaining UCOP review, and systems planning. Budget timing remains an estimate to confirm."
     },
     {
+      "id": "faculty-votes",
+      "title": "BSE faculty voting records",
+      "date": "September 2025 and February 25, 2026",
+      "kind": "Faculty ballots and campus review record",
+      "note": "The initial planning vote’s updated tally is recorded in the campus Senate review packet as 21 in favor, 1 opposed, and 2 abstentions. The February 25 closing-ballot message confirms 21 yes, 5 no, and 1 abstention on the revised proposal."
+    },
+    {
+      "id": "graduate-council",
+      "title": "Graduate Council approval letter",
+      "date": "March 2 vote; March 4, 2026 letter",
+      "kind": "Academic Senate approval record",
+      "note": "The chair’s letter records approval by 15 in favor and 0 opposed at the March 2 meeting, including the three student members, and forwards the proposal for Divisional Council review."
+    },
+    {
+      "id": "planning-dec2",
+      "title": "Faculty outreach and curriculum planning check-in",
+      "date": "December 2, 2026",
+      "kind": "Planning discussion",
+      "note": "December is for preparation and faculty outreach. The proposed window for two 90-minute sessions is January 21–February 4, with interest and availability sought before December 18. Planning support, participation, and exact dates remain to be confirmed."
+    },
+    {
       "id": "ccga",
       "title": "CCGA approval update",
-      "date": "November 10, 2026",
+      "date": "November 4 vote; November 10, 2026 confirmation",
       "kind": "Correspondence",
-      "note": "Approval was reported on November 10 as having occurred the previous week; the exact vote date is not established here."
+      "note": "The CCGA reviewer confirmed unanimous approval at the November 4 meeting. This establishes the vote date in addition to the earlier approval update."
     },
     {
       "id": "admissions",
@@ -1367,6 +1461,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-02",
+      "title": "Faculty support, governance votes, and design planning",
+      "detail": "Added the faculty voting history and Graduate Council’s 15–0 approval, confirmed CCGA’s unanimous November 4 vote, and updated the proposed faculty design window to January 21–February 4. The snapshot date is labeled Last revised."
+    },
     {
       "date": "2026-12-01",
       "title": "Initial public planning snapshot",

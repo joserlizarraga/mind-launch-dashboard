@@ -1,6 +1,6 @@
 # MInD launch dashboard
 
-A public planning summary for the Master of Instructional Design at the UC Berkeley School of Education. Initial snapshot: December 1, 2026. Maintained by José Ramón Lizárraga.
+A public planning summary for the Master of Instructional Design at the UC Berkeley School of Education. Initial snapshot: December 1, 2026. Last revised: December 2, 2026. Maintained by José Ramón Lizárraga.
 
 The site includes approval milestones, proposed next steps, a filterable launch checklist, a coordination map, and source notes. It uses the supplied Berkeley and MInD branding. It has no build step, external JavaScript dependencies, tracking, or credentials.
 
@@ -14,13 +14,13 @@ Official setup documentation: https://docs.github.com/en/pages/getting-started-w
 
 1. Review the new emails and current working documents with José. Keep the detailed source register outside this public repository.
 2. Edit `docs/dashboard-data.js`. This is the authoritative content file. Preserve IDs when updating existing tasks and milestones.
-3. Update `reviewedAt`, `version`, and the `updates` array only after a substantive review. Add or revise a public source note for each change. Do not advance the review date merely because the page was rebuilt.
+3. Update `reviewedAt` (the date displayed as **Last revised**), `version`, and the `updates` array after a substantive content revision. Add or revise a public source note for each change. Do not advance the revision date merely because the page was rebuilt.
 4. Run `python3 scripts/validate.py`. It checks source references, unique IDs, checklist coverage, and excluded private content, then refreshes `docs/snapshot.json` from the authoritative file.
 5. Review the site at desktop and mobile widths. Commit the reviewed changes. GitHub Pages will publish the selected branch.
 
 Suggested update request:
 
-> Update the MInD dashboard using the latest Berkeley launch correspondence and current planning documents. Preserve existing IDs, distinguish confirmed decisions from proposals and estimates, and keep the page suitable for a public audience. Update the review date, source notes, and change record after checking the evidence. Validate the site and publish the changes to GitHub Pages.
+> Update the MInD dashboard using the latest Berkeley launch correspondence and current planning documents. Preserve existing IDs, distinguish confirmed decisions from proposals and estimates, and keep the page suitable for a public audience. Update the Last revised date, source notes, and change record after checking the evidence. Validate the site and publish the changes to GitHub Pages.
 
 ## Content conventions
 
