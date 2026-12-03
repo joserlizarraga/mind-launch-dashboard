@@ -2,7 +2,7 @@
 
 A public planning summary for the Master of Instructional Design at the UC Berkeley School of Education. Initial snapshot: December 1, 2026. Last revised: December 2, 2026. Maintained by José Ramón Lizárraga.
 
-The site includes approval milestones, proposed next steps, a filterable launch checklist, a coordination map, and source notes. It uses the supplied Berkeley and MInD branding. It has no build step, external JavaScript dependencies, tracking, or credentials.
+The site includes approval milestones, proposed next steps, a general budget and funding overview, a filterable launch checklist, a coordination map, and source notes. It uses the supplied Berkeley and MInD branding. It has no build step, external JavaScript dependencies, tracking, or credentials.
 
 ## Publishing on GitHub Pages
 
@@ -31,7 +31,7 @@ Suggested update request:
 - `To confirm` means the reviewed record does not establish applicability, completion, ownership, or timing.
 - `Conditional` retains campus tasks that apply only in certain circumstances.
 
-The 36 actionable campus checklist entries remain distinct, including the initial fee submission and the recurring annual fee task. Nine program priorities track the immediate MInD context. The template's unchecked boxes are never imported as program completion evidence. Milestone date labels retain their original precision; proposed months are not turned into exact deadlines.
+The 36 actionable campus checklist entries remain distinct, including the initial fee submission and the recurring annual fee task. Eleven program priorities track the immediate MInD context. The template's unchecked boxes are never imported as program completion evidence. Milestone date labels retain their original precision; proposed months are not turned into exact deadlines.
 
 ## Public content boundary
 

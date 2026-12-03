@@ -27,6 +27,7 @@
   <nav class="dashboard-nav" aria-label="Dashboard sections"><div class="wrap tabs" role="tablist" aria-label="Dashboard sections">
     <button id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="overview" data-tab="overview">Overview</button>
     <button id="tab-roadmap" type="button" role="tab" aria-selected="false" aria-controls="roadmap" tabindex="-1" data-tab="roadmap">Roadmap</button>
+    <button id="tab-funding" type="button" role="tab" aria-selected="false" aria-controls="funding" tabindex="-1" data-tab="funding">Budget &amp; funding</button>
     <button id="tab-checklist" type="button" role="tab" aria-selected="false" aria-controls="checklist" tabindex="-1" data-tab="checklist">Launch checklist</button>
     <button id="tab-people" type="button" role="tab" aria-selected="false" aria-controls="people" tabindex="-1" data-tab="people">People &amp; roles</button>
     <button id="tab-sources" type="button" role="tab" aria-selected="false" aria-controls="sources" tabindex="-1" data-tab="sources">Source notes</button>
@@ -49,6 +50,11 @@
       <div class="notice"><strong>Read the dates as labeled.</strong> Reporting dates, proposed windows, and timing estimates are distinguished below. The first intake and application calendar remain open.</div>
       <div class="roadmap-controls"><div class="segmented" role="group" aria-label="Milestone period"><button class="active" type="button" data-period="all" aria-pressed="true">All milestones</button><button type="button" data-period="Completed" aria-pressed="false">Completed steps</button><button type="button" data-period="Planned" aria-pressed="false">Work ahead</button></div><label class="select-label">Workstream<select id="timeline-area"><option value="">All workstreams</option><option>Approvals</option><option>Curriculum</option><option>Operations</option></select></label></div>
       <p class="result-count" id="timeline-count" aria-live="polite"></p><ol class="timeline" id="timeline-list"></ol>
+    </section>
+    <section id="funding" role="tabpanel" aria-labelledby="tab-funding" class="panel" hidden>
+      <div class="section-intro"><div><p class="eyebrow ink">Funding approach</p><h2>Budget and funding</h2></div></div>
+      <p class="lead">A general overview of the program’s funding approach and the financial planning ahead.</p>
+      <div class="workstreams" id="funding-overview"></div>
     </section>
     <section id="checklist" role="tabpanel" aria-labelledby="tab-checklist" class="panel" hidden>
       <div class="section-intro"><div><p class="eyebrow ink">A shared launch agenda</p><h2>Launch checklist</h2></div><button class="secondary-button" id="export-csv" type="button">Download checklist</button></div>

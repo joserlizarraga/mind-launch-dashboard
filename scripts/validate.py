@@ -16,7 +16,7 @@ allowed_status = {'Confirmed','Underway','Pending approval','Proposed','To confi
 for collection in ('tasks','milestones','sources','decisions'):
     ids = [x['id'] for x in data[collection]]
     assert len(ids) == len(set(ids)), f'Duplicate {collection} IDs'
-for collection in ('tasks','milestones','decisions','approvals','workstreams'):
+for collection in ('tasks','milestones','decisions','approvals','workstreams','financialOverview'):
     for item in data[collection]:
         assert item['sourceIds'], f'Missing source in {collection}'
         assert set(item['sourceIds']) <= sources, f'Unknown source in {collection}'
@@ -25,6 +25,9 @@ for task in data['tasks']:
     assert task['title'] and task['timing'] and task['next']
 assert len([t for t in data['tasks'] if t['origin']=='Campus checklist']) == 36, 'Incomplete campus checklist'
 assert set(data['focusIds']) <= {t['id'] for t in data['tasks']}
+for item in data['financialOverview']:
+    assert item['status'] in allowed_status
+    assert item['taskId'] in {t['id'] for t in data['tasks']}
 public_text = source + (root/'docs/app.js').read_text() + (root/'docs/index.html').read_text()
 for forbidden in ('mail.google.com','docs.google.com','drive.google.com','@berkeley.edu','@gmail.com','attachment_id','BEGIN PRIVATE KEY'):
     assert forbidden not in public_text, f'Private content marker: {forbidden}'

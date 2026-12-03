@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-02",
-  "version": "2026.12.02",
+  "version": "2026.12.02.1",
   "maintainer": "José Ramón Lizárraga",
   "audience": "Public summary",
   "currentPhase": "Final UCOP review and launch planning",
@@ -138,14 +138,16 @@
       ]
     },
     {
-      "title": "Fees and financial aid",
+      "title": "Budget, funding, and financial aid",
       "status": "Underway",
-      "detail": "The initial FASO questionnaire is documented. Fee-cycle timing and updated enrollment assumptions need coordination.",
-      "next": "Confirm the budget calendar and reconnect with FASO.",
+      "detail": "Budget and funding planning connects startup and operating needs with the self-supporting model. Financial aid coordination has begun; fee timing and enrollment assumptions need confirmation.",
+      "next": "Refresh the financial overview, confirm the fee calendar, and reconnect with FASO.",
       "sourceIds": [
         "faso",
-        "coordination"
-      ]
+        "coordination",
+        "funding-planning"
+      ],
+      "summaryTab": "funding"
     },
     {
       "title": "Staffing and student support",
@@ -165,6 +167,40 @@
         "legacy-plan",
         "admissions",
         "coordination"
+      ]
+    }
+  ],
+  "financialOverview": [
+    {
+      "title": "Self-supporting model",
+      "status": "Proposed",
+      "detail": "MInD is planned as a self-supporting graduate program, with program fee revenue supporting ongoing operations.",
+      "next": "Revisit budget and enrollment assumptions as launch plans are confirmed.",
+      "taskId": "program-financial-overview",
+      "sourceIds": [
+        "proposal",
+        "coordination"
+      ]
+    },
+    {
+      "title": "Startup and operating needs",
+      "status": "To confirm",
+      "detail": "Financial planning considers the resources needed for curriculum development, teaching, administration, and student support.",
+      "next": "Update the funding overview alongside curriculum, staffing, and launch planning.",
+      "taskId": "program-financial-overview",
+      "sourceIds": [
+        "proposal",
+        "funding-planning"
+      ]
+    },
+    {
+      "title": "Philanthropic opportunities",
+      "status": "Proposed",
+      "detail": "Potential philanthropic support and lessons from comparable campus programs are opportunities to explore.",
+      "next": "Explore relevant campus introductions.",
+      "taskId": "program-funding-learning",
+      "sourceIds": [
+        "funding-planning"
       ]
     }
   ],
@@ -1358,6 +1394,44 @@
         "curriculum",
         "admissions"
       ]
+    },
+    {
+      "id": "program-financial-overview",
+      "origin": "Program priorities",
+      "title": "Refresh the program financial overview",
+      "area": "Funding",
+      "partner": "BSE leadership and budget partners",
+      "phase": "Current planning",
+      "timing": "Alongside launch planning",
+      "status": "Proposed",
+      "owner": "To confirm",
+      "detail": "Prepare a general overview of the funding model and startup and operating needs, informed by the existing budget and updated launch assumptions.",
+      "update": "A general financial overview is available on the dashboard. Budget assumptions and funding arrangements need review.",
+      "next": "Review the financial overview with BSE leadership and budget partners.",
+      "dependency": "Launch timing, enrollment assumptions, and staffing plans inform the financial overview.",
+      "sourceIds": [
+        "funding-planning",
+        "proposal",
+        "coordination"
+      ]
+    },
+    {
+      "id": "program-funding-learning",
+      "origin": "Program priorities",
+      "title": "Explore campus funding approaches",
+      "area": "Funding",
+      "partner": "BSE Development and External Relations",
+      "phase": "Current planning",
+      "timing": "As launch planning progresses",
+      "status": "Proposed",
+      "owner": "To confirm",
+      "detail": "Explore relevant campus experience with philanthropic support and self-supporting graduate programs.",
+      "update": "A campus introduction has been offered. Consultation and any philanthropic support remain exploratory.",
+      "next": "Follow up on the offer of a campus introduction.",
+      "dependency": "",
+      "sourceIds": [
+        "funding-planning"
+      ]
     }
   ],
   "sources": [
@@ -1367,6 +1441,13 @@
       "date": "December 1, 2026",
       "kind": "Correspondence",
       "note": "Academic Council approval, remaining UCOP review, and systems planning. Budget timing remains an estimate to confirm."
+    },
+    {
+      "id": "funding-planning",
+      "title": "Budget and funding planning",
+      "date": "December 2, 2026",
+      "kind": "Correspondence",
+      "note": "Planning correspondence recommends a general financial overview and exploration of campus experience with philanthropic support."
     },
     {
       "id": "faculty-votes",
@@ -1461,6 +1542,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-02",
+      "title": "General budget and funding overview",
+      "detail": "Added a high-level funding overview, expanded the financial workstream, and recorded proposed follow-up on budget assumptions and campus funding approaches."
+    },
     {
       "date": "2026-12-02",
       "title": "Faculty support, governance votes, and design planning",
