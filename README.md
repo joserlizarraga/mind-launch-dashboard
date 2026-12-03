@@ -14,7 +14,7 @@ Official setup documentation: https://docs.github.com/en/pages/getting-started-w
 
 1. Review the new emails and current working documents with José. Keep the detailed source register outside this public repository.
 2. Edit `docs/dashboard-data.js`. This is the authoritative content file. Preserve IDs when updating existing tasks and milestones.
-3. Update `reviewedAt` (the date displayed as **Last revised**), `version`, and the `updates` array after a substantive content revision. Add or revise a public source note for each change. Do not advance the revision date merely because the page was rebuilt.
+3. Update `reviewedAt` (the date displayed as **Last revised**), `version`, and the `updates` array after a substantive content revision. Keep both script query versions in `docs/index.html` aligned with `version` so returning visitors receive a consistent snapshot. Add or revise a public source note for each change. Do not advance the revision date merely because the page was rebuilt.
 4. Run `python3 scripts/validate.py`. It checks source references, unique IDs, checklist coverage, and excluded private content, then refreshes `docs/snapshot.json` from the authoritative file.
 5. Review the site at desktop and mobile widths. Commit the reviewed changes. GitHub Pages will publish the selected branch.
 

@@ -2,6 +2,7 @@
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 root = Path(__file__).resolve().parents[1]
 data_file = root / 'docs' / 'dashboard-data.js'
@@ -32,8 +33,10 @@ public_text = source + (root/'docs/app.js').read_text() + (root/'docs/index.html
 for forbidden in ('mail.google.com','docs.google.com','drive.google.com','@berkeley.edu','@gmail.com','attachment_id','BEGIN PRIVATE KEY'):
     assert forbidden not in public_text, f'Private content marker: {forbidden}'
 html = (root/'docs/index.html').read_text()
+for script in ('dashboard-data.js', 'app.js'):
+    assert f'{script}?v={data["version"]}' in html, f'Stale script version: {script}'
 for relative in re.findall(r'(?:src|href)="([^"#]+)"', html):
     if not re.match(r'\w+:', relative):
-        assert (root/'docs'/relative).is_file(), f'Missing asset {relative}'
+        assert (root/'docs'/urlsplit(relative).path).is_file(), f'Missing asset {relative}'
 (root/'docs/snapshot.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 print(f'Valid public snapshot: {len(data["tasks"])} tasks, {len(data["milestones"])} milestones, {len(sources)} source notes.')
