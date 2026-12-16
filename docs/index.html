@@ -8,8 +8,8 @@
   <title>MInD | Launch dashboard</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <script src="dashboard-data.js?v=2026.12.02.1" defer></script>
-  <script src="app.js?v=2026.12.02.1" defer></script>
+  <script src="dashboard-data.js?v=2026.12.16.1" defer></script>
+  <script src="app.js?v=2026.12.16.1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to dashboard</a>
@@ -23,31 +23,31 @@
       <div class="brand-art"><img src="assets/mind-brand.png" width="1920" height="1080" alt="MInD blue and gold identity"></div>
     </div>
   </section>
-  <div class="snapshot-band"><div class="wrap snapshot-inner"><span><span class="mini-label">CURRENT PHASE</span><span id="current-phase">Final UCOP review and launch planning</span></span><span><span class="mini-label">LAST REVISED</span><time id="review-date" datetime="2026-12-02">December 2, 2026</time></span></div></div>
+  <div class="snapshot-band"><div class="wrap snapshot-inner"><span><span class="mini-label">CURRENT PHASE</span><span id="current-phase">Final UCOP review and launch planning</span></span><span><span class="mini-label">LAST REVISED</span><time id="review-date" datetime="2026-12-16">December 16, 2026</time></span></div></div>
   <nav class="dashboard-nav" aria-label="Dashboard sections"><div class="wrap tabs" role="tablist" aria-label="Dashboard sections">
     <button id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="overview" data-tab="overview">Overview</button>
     <button id="tab-roadmap" type="button" role="tab" aria-selected="false" aria-controls="roadmap" tabindex="-1" data-tab="roadmap">Roadmap</button>
     <button id="tab-funding" type="button" role="tab" aria-selected="false" aria-controls="funding" tabindex="-1" data-tab="funding">Budget &amp; funding</button>
     <button id="tab-checklist" type="button" role="tab" aria-selected="false" aria-controls="checklist" tabindex="-1" data-tab="checklist">Launch checklist</button>
-    <button id="tab-people" type="button" role="tab" aria-selected="false" aria-controls="people" tabindex="-1" data-tab="people">People &amp; roles</button>
+    <button id="tab-people" type="button" role="tab" aria-selected="false" aria-controls="people" tabindex="-1" data-tab="people">Teams &amp; roles</button>
     <button id="tab-sources" type="button" role="tab" aria-selected="false" aria-controls="sources" tabindex="-1" data-tab="sources">Source notes</button>
   </div></nav>
   <main id="main" class="wrap" tabindex="-1">
-    <noscript><p>This dashboard uses JavaScript for its interactive views. As of December 2, 2026, BSE faculty endorsement and unanimous Graduate Council approval are recorded, Academic Council approval is complete, and final UCOP approval is pending. Spring 2028 remains a possible first intake, subject to further approvals.</p></noscript>
+    <noscript><p>This dashboard uses JavaScript for its interactive views. As of December 16, 2026, the UC Academic Council has approved MInD. Final UCOP approval is pending. The first faculty curriculum meeting is scheduled for January 29, 2027. Fall 2028 is the working target for enrollment, subject to approvals and campus readiness.</p></noscript>
     <section id="overview" role="tabpanel" aria-labelledby="tab-overview" class="panel">
-      <div class="section-intro"><div><p class="eyebrow ink">At a glance</p><h2>From approval to implementation</h2></div><span class="snapshot-tag">Planning snapshot <span id="version-label">2026.12.02</span></span></div>
+      <div class="section-intro"><div><p class="eyebrow ink">At a glance</p><h2>From approval to implementation</h2></div><span class="snapshot-tag">Planning snapshot <span id="version-label">2026.12.16.1</span></span></div>
       <p class="lead" id="overview-summary"></p>
       <div class="overview-grid">
         <section class="approval-card"><div class="card-title"><h3>Approval pathway</h3><button type="button" class="text-button" data-switch="roadmap">View history</button></div><ol class="approval-list" id="approval-list"></ol><p class="caption">Faculty endorsement and Graduate Council approval underpin program development. Final UCOP approval is still pending.</p></section>
-        <section class="intake-card"><p class="eyebrow ink">Possible first intake</p><h3 id="intake-term">Spring 2028</h3><span class="status pending" id="intake-status">Under exploration</span><p id="intake-note"></p><p class="small" id="intake-requirement">Requires the remaining approvals and Graduate Council approval of a spring first admit term.</p><button type="button" class="text-button" data-decision="first-term">Read the open decision</button></section>
+        <section class="intake-card"><p class="eyebrow ink">First cohort</p><h3 id="intake-term">Fall 2028</h3><span class="status pending" id="intake-status">Working target</span><p id="intake-note"></p><p class="small" id="intake-requirement">The first admit term and application dates depend on remaining approvals and campus readiness.</p><button type="button" class="text-button" data-decision="first-term">Read the open decision</button></section>
       </div>
-      <section class="focus-section"><div class="section-heading"><div><p class="eyebrow ink">Immediate focus</p><h2>The next conversations</h2></div><span class="small muted">Timing and ownership to be agreed</span></div><div class="focus-grid" id="focus-grid"></div></section>
+      <section class="focus-section"><div class="section-heading"><div><p class="eyebrow ink">Immediate focus</p><h2>The next conversations</h2></div></div><div class="focus-grid" id="focus-grid"></div></section>
       <section class="workstreams-section"><div class="section-heading"><div><p class="eyebrow ink">Work in motion</p><h2>Launch workstreams</h2></div><button type="button" class="text-button" data-switch="checklist">Explore the checklist</button></div><div class="workstreams" id="workstreams"></div></section>
       <section class="decisions-section"><div class="section-heading"><div><p class="eyebrow ink">Decisions ahead</p><h2>What needs agreement</h2></div></div><div class="decision-list" id="decision-list"></div></section>
     </section>
     <section id="roadmap" role="tabpanel" aria-labelledby="tab-roadmap" class="panel" hidden>
       <div class="section-intro"><div><p class="eyebrow ink">The path so far and ahead</p><h2>Program roadmap</h2></div></div><p class="lead">A record of completed steps and a working sequence for the next phase.</p>
-      <div class="notice"><strong>Read the dates as labeled.</strong> Reporting dates, proposed windows, and timing estimates are distinguished below. The first intake and application calendar remain open.</div>
+      <div class="notice"><strong>Read the dates as labeled.</strong> Reporting dates, proposed windows, and timing estimates are distinguished below. Fall 2028 is a working target. Application dates are still open.</div>
       <div class="roadmap-controls"><div class="segmented" role="group" aria-label="Milestone period"><button class="active" type="button" data-period="all" aria-pressed="true">All milestones</button><button type="button" data-period="Completed" aria-pressed="false">Completed steps</button><button type="button" data-period="Planned" aria-pressed="false">Work ahead</button></div><label class="select-label">Workstream<select id="timeline-area"><option value="">All workstreams</option><option>Approvals</option><option>Curriculum</option><option>Operations</option></select></label></div>
       <p class="result-count" id="timeline-count" aria-live="polite"></p><ol class="timeline" id="timeline-list"></ol>
     </section>
@@ -64,7 +64,7 @@
       <div class="results-heading"><p class="result-count" id="task-count" aria-live="polite"></p><span class="small muted">Select a task to see context and the next step</span></div><div id="task-table"></div><div class="load-more"><button class="secondary-button" id="show-more" type="button">Show more tasks</button></div>
     </section>
     <section id="people" role="tabpanel" aria-labelledby="tab-people" class="panel" hidden>
-      <div class="section-intro"><div><p class="eyebrow ink">Working together</p><h2>People and planning roles</h2></div></div><p class="lead">BSE leadership and the campus partners in the current launch conversation.</p><div class="notice">This is a coordination map. Task assignments, faculty appointments, and teaching commitments are confirmed through their respective processes.</div><div id="people-groups"></div>
+      <div class="section-intro"><div><p class="eyebrow ink">Working together</p><h2>Teams and planning roles</h2></div></div><p class="lead">Who coordinates curriculum, admissions, financial aid and launch planning.</p><div class="notice">This is a coordination map. Task assignments, faculty appointments, and teaching commitments are confirmed through their respective processes.</div><div id="people-groups"></div>
     </section>
     <section id="sources" role="tabpanel" aria-labelledby="tab-sources" class="panel" hidden>
       <div class="section-intro"><div><p class="eyebrow ink">The record behind the summary</p><h2>Source notes and updates</h2></div><button class="secondary-button" id="export-snapshot" type="button">Download public snapshot</button></div><p class="lead">This dashboard is a maintained summary of the program’s working record.</p><div class="source-policy"><h3>How to read this page</h3><p>Recent correspondence governs current approval and launch status. The latest curriculum working plan guides the proposed design phase. Older plans provide history; their dates are not carried forward as commitments.</p><p>Original correspondence and working documents remain in their existing locations. Public notes describe the basis for each update. A detailed source register is maintained separately.</p><p class="small"><strong>Maintained by José Ramón Lizárraga.</strong> Updates are reviewed and published as a new snapshot; this page does not automatically synchronize with email or Drive.</p></div><div class="source-grid" id="source-grid"></div><section class="change-log"><h3>Update record</h3><div id="change-log"></div></section>

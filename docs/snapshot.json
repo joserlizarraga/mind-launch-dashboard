@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-02",
-  "version": "2026.12.02.1",
+  "reviewedAt": "2026-12-16",
+  "version": "2026.12.16.1",
   "maintainer": "José Ramón Lizárraga",
   "audience": "Public summary",
   "currentPhase": "Final UCOP review and launch planning",
-  "summary": "MInD planning builds on BSE faculty endorsement and unanimous Graduate Council approval. Academic Council approval is complete; final UCOP review remains pending as launch planning continues.",
+  "summary": "The UC Academic Council approved MInD. Final approval from the UC Office of the President (UCOP) is pending. Five BSE faculty members have joined the curriculum working group, which meets January 29, 2027.",
   "intake": {
-    "label": "Spring 2028",
-    "status": "Under exploration",
-    "note": "The first admit term and application calendar are not yet confirmed."
+    "label": "Fall 2028",
+    "status": "Working target",
+    "note": "The Financial Aid and Scholarships Office (FASO) identified Fall 2028 as the earliest start it can currently support."
   },
   "approvals": [
     {
-      "title": "BSE faculty",
+      "title": "BSE Senate faculty",
       "status": "Confirmed",
       "note": "February 25, 2026: 21 yes, 5 no, 1 abstention.",
       "sourceIds": [
@@ -47,59 +47,64 @@
     {
       "title": "UCOP final review",
       "status": "Pending approval",
-      "note": "Provost and president; new year estimate.",
+      "note": "Awaiting the provost and president’s decision.",
       "sourceIds": [
         "coordination"
       ]
     }
   ],
   "focusIds": [
+    "program-curriculum",
     "program-meeting",
-    "program-fee-cycle",
-    "program-curriculum"
+    "program-fee-cycle"
   ],
   "decisions": [
     {
       "id": "first-term",
       "title": "First admit term and admissions calendar",
-      "detail": "Determine whether Spring 2028 is the first intake, obtain the required campus approval, and then agree on the application calendar.",
-      "owner": "BSE and Graduate Division",
+      "detail": "BSE is planning for Fall 2028. Final approval, accreditation requirements, campus systems and financial aid arrangements still need to be resolved before the first term and application dates can be confirmed. A spring start would require Graduate Council approval and renewed confirmation from FASO.",
+      "owner": "BSE, Graduate Division and FASO",
       "timing": "Before application activation",
       "sourceIds": [
+        "fall-guidance",
+        "coordination",
         "admissions",
-        "coordination"
+        "screening"
       ]
     },
     {
       "id": "fees",
       "title": "Fee proposal cycle and submission dates",
-      "detail": "Confirm the AY 2027–28 submission route and both campus and UCOP deadlines for a possible Spring 2028 start.",
+      "detail": "Ask the Budget Office which fee proposal cycle applies to a Fall 2028 start and when campus and UCOP submissions are due. The earlier 2027–28 estimate applied to the spring scenario.",
       "owner": "BSE and Budget Office",
-      "timing": "Confirm promptly",
+      "timing": "Before the first fee submission",
       "sourceIds": [
+        "fall-guidance",
         "coordination",
         "checklist"
       ]
     },
     {
       "id": "faculty",
-      "title": "Faculty contributions and curriculum sessions",
-      "detail": "Confirm the initial faculty group and planning support, seek expressions of interest and availability before December 18, and schedule two 90-minute design sessions within January 21–February 4. Dates remain proposed; teaching assignments require separate agreement.",
-      "owner": "BSE leadership and academic planning team",
-      "timing": "December outreach; January 21–February 4 proposed",
+      "title": "Curriculum priorities and faculty contributions",
+      "detail": "What should every graduate be able to do? On January 29, faculty will review the proposed outcomes and identify where students practice and demonstrate them. The group will schedule a second session to map the courses, internship and capstone. Teaching assignments remain separate.",
+      "owner": "BSE faculty working group",
+      "timing": "January 29, 2027 and spring review",
       "sourceIds": [
-        "planning-dec2",
+        "faculty-meeting",
+        "group-scope",
         "curriculum"
       ]
     },
     {
       "id": "pathways",
       "title": "Enrollment pattern and course availability",
-      "detail": "Agree on which enrollment pathways open with the first cohort and validate the sequence against course availability and financial aid requirements.",
+      "detail": "Decide whether to offer both full-time and part-time study to the first cohort. Check the fall-entry sequences against course availability, internship capacity and financial aid requirements.",
       "owner": "BSE, Graduate Division, and FASO",
       "timing": "Before scheduling and recruitment",
       "sourceIds": [
         "curriculum",
+        "fall-guidance",
         "admissions"
       ]
     }
@@ -108,41 +113,46 @@
     {
       "title": "Approvals and governance",
       "status": "Pending approval",
-      "detail": "BSE faculty endorsed the revised proposal, Graduate Council approved it 15–0, and systemwide Senate approval is complete. Final UCOP review and approval of any spring first admit term remain open.",
-      "next": "Track the approval notice and the first-term decision.",
+      "detail": "BSE Senate faculty endorsed the proposal. Graduate Council voted 15–0 in favor, and the systemwide Senate review is complete. Final UCOP review is pending.",
+      "next": "Track the final UCOP decision and confirm any remaining accreditation steps.",
       "sourceIds": [
         "faculty-votes",
         "graduate-council",
         "ccga",
         "coordination",
-        "admissions"
+        "screening",
+        "fall-guidance"
       ]
     },
     {
       "title": "Curriculum and faculty",
-      "status": "Proposed",
-      "detail": "December is reserved for preparation and outreach. Two 90-minute faculty sessions are proposed for January 21–February 4 to review curriculum direction, course mapping, and contributions.",
-      "next": "Confirm planning support and invite the initial group to indicate interest and availability before December 18.",
+      "status": "Underway",
+      "detail": "Five faculty members will help shape the curriculum through May 2027. Colleagues across BSE can suggest a case, review a course or propose another contribution to the MInD planning team.",
+      "next": "Circulate the draft outcomes and course map before the first meeting.",
       "sourceIds": [
-        "planning-dec2",
+        "faculty-meeting",
+        "group-scope",
+        "faculty-update",
         "curriculum"
       ]
     },
     {
       "title": "Systems and admissions",
       "status": "Underway",
-      "detail": "Registrar and Graduate Division partners have been brought into launch coordination.",
-      "next": "Agree on setup steps, dependencies, and the application calendar.",
+      "detail": "The Registrar, Graduate Division and Financial Aid are coordinating with BSE on the Fall 2028 planning target. The application calendar is still open.",
+      "next": "Confirm who will handle each system setup step and when it can begin.",
       "sourceIds": [
-        "coordination"
+        "coordination",
+        "fall-guidance"
       ]
     },
     {
       "title": "Budget, funding, and financial aid",
       "status": "Underway",
-      "detail": "Budget and funding planning connects startup and operating needs with the self-supporting model. Financial aid coordination has begun; fee timing and enrollment assumptions need confirmation.",
-      "next": "Refresh the financial overview, confirm the fee calendar, and reconnect with FASO.",
+      "detail": "FASO has already begun its 2027–28 work. The Fall 2028 target gives BSE and campus partners a common timetable for reviewing fees, enrollment and aid.",
+      "next": "Confirm the fee calendar with the Budget Office and review enrollment options with FASO.",
       "sourceIds": [
+        "fall-guidance",
         "faso",
         "coordination",
         "funding-planning"
@@ -184,11 +194,13 @@
     },
     {
       "title": "Startup and operating needs",
-      "status": "To confirm",
-      "detail": "Financial planning considers the resources needed for curriculum development, teaching, administration, and student support.",
-      "next": "Update the funding overview alongside curriculum, staffing, and launch planning.",
+      "status": "Underway",
+      "detail": "Faculty planning is underway. BSE will need to budget separately for course development, teaching, administration and student support.",
+      "next": "Update cost and enrollment estimates for a Fall 2028 start.",
       "taskId": "program-financial-overview",
       "sourceIds": [
+        "group-scope",
+        "fall-guidance",
         "proposal",
         "funding-planning"
       ]
@@ -230,7 +242,7 @@
     {
       "id": "faculty-proposal-vote",
       "when": "February 25, 2026",
-      "title": "BSE faculty endorse the revised proposal",
+      "title": "BSE Senate faculty endorse the revised proposal",
       "detail": "The second faculty ballot closed with 21 yes votes, 5 no votes, and 1 abstention, for 27 votes total. Faculty support provides the basis for moving forward with program development and implementation planning.",
       "area": "Approvals",
       "state": "Completed",
@@ -289,11 +301,12 @@
       "id": "spring-path",
       "when": "September 22, 2026",
       "title": "A spring first intake explored",
-      "detail": "Graduate Division reports admissions openness to Spring 2028, subject to approvals and operational planning.",
+      "detail": "Graduate Division explored a Spring 2028 start, subject to Graduate Council approval. Financial Aid later identified Fall 2028 as the earliest term it could support.",
       "area": "Operations",
       "state": "Completed",
       "sourceIds": [
-        "admissions"
+        "admissions",
+        "fall-guidance"
       ]
     },
     {
@@ -321,12 +334,13 @@
     {
       "id": "revision4",
       "when": "October 2026",
-      "title": "Revision 4 proposal in the working record",
-      "detail": "The revised proposal provides the current program reference for implementation planning.",
+      "title": "External review informs the revised proposal",
+      "detail": "Five external reviewers examined academic rigor, curriculum, faculty commitments and viability. BSE revised the curriculum, academic leadership and staffing plans before the systemwide vote.",
       "area": "Approvals",
       "state": "Completed",
       "sourceIds": [
-        "proposal"
+        "proposal",
+        "faculty-update"
       ]
     },
     {
@@ -377,7 +391,7 @@
       "id": "faculty-planning-dec2",
       "when": "December 2, 2026",
       "title": "Faculty planning approach refined",
-      "detail": "The planning discussion confirmed December preparation and outreach, with collective faculty design work proposed for January and early February. The initial group, planning support, and meeting dates still need confirmation.",
+      "detail": "The initial plan called for December outreach and a January start to collective curriculum design.",
       "area": "Curriculum",
       "state": "Completed",
       "sourceIds": [
@@ -386,43 +400,70 @@
       ]
     },
     {
-      "id": "faculty-outreach",
-      "when": "By December 18, 2026, target",
-      "title": "Gather faculty interest and availability",
-      "detail": "Confirm the initial outreach group and planning support, then invite expressions of interest and availability before semester end. Prepare the curriculum packet and agendas for the two design sessions.",
-      "area": "Curriculum",
-      "state": "Planned",
+      "id": "fall-target",
+      "when": "December 3, 2026",
+      "title": "BSE adopts Fall 2028 as its planning target",
+      "detail": "Financial Aid identified Fall 2028 as the earliest start it could support. Final approvals and campus readiness will determine when students can enroll.",
+      "area": "Operations",
+      "state": "Completed",
       "sourceIds": [
-        "planning-dec2",
-        "curriculum"
+        "fall-guidance"
+      ]
+    },
+    {
+      "id": "faculty-outreach",
+      "when": "December 4–11, 2026",
+      "title": "Five faculty join the curriculum working group",
+      "detail": "Five faculty members agreed to participate and the first meeting is scheduled. The planning group welcomes contributions from colleagues across BSE.",
+      "area": "Curriculum",
+      "state": "Completed",
+      "sourceIds": [
+        "group-scope",
+        "faculty-meeting",
+        "faculty-update"
       ]
     },
     {
       "id": "meeting",
-      "when": "December 2026, requested",
-      "title": "Convene a launch planning meeting",
-      "detail": "Agree on the information needed, immediate tasks, responsible owners, and which activities can proceed before final approval.",
+      "when": "Requested before winter break",
+      "title": "Coordinate campus launch planning",
+      "detail": "The campus planning meeting was requested separately from the faculty session. Its date is open. Partners will need to identify what can proceed before approval and who will lead each task.",
       "area": "Operations",
       "state": "Planned",
       "sourceIds": [
-        "coordination"
+        "coordination",
+        "fall-guidance"
       ]
     },
     {
-      "id": "faculty-session",
-      "when": "January 21–February 4, 2027, proposed",
-      "title": "Hold two faculty curriculum design sessions",
-      "detail": "Session 1: review program outcomes and curriculum direction. Session 2: map course connections, identify gaps, and explore contributions. Each session is planned for 90 minutes; exact dates depend on faculty availability. Cluster presentations remain part of broader outreach.",
+      "id": "advance-materials",
+      "when": "Early January 2027, planned",
+      "title": "Share materials for faculty review",
+      "detail": "Send the draft learning goals, course briefs and curriculum map so faculty can flag gaps before the discussion.",
       "area": "Curriculum",
       "state": "Planned",
       "sourceIds": [
-        "planning-dec2",
+        "group-scope",
+        "faculty-meeting",
         "curriculum"
       ]
     },
     {
+      "id": "faculty-session",
+      "when": "January 29, 2027, scheduled",
+      "title": "First faculty curriculum discussion",
+      "detail": "Faculty will consider what all graduates should know and be able to do, how courses build on one another and how the internship leads into the capstone. The group will set the follow-up date together.",
+      "area": "Curriculum",
+      "state": "Planned",
+      "sourceIds": [
+        "faculty-meeting",
+        "group-scope",
+        "faculty-update"
+      ]
+    },
+    {
       "id": "ucop",
-      "when": "New year 2027, estimate",
+      "when": "Early 2027, estimate",
       "title": "Receive final UCOP decision",
       "detail": "The December update anticipates a few months for this step. The date remains an estimate.",
       "area": "Approvals",
@@ -433,23 +474,26 @@
     },
     {
       "id": "spring-design",
-      "when": "Spring 2027, proposed",
-      "title": "Refine course briefs and the curriculum package",
-      "detail": "The working plan proposes targeted consultations, concentration coverage review, and a late-spring coherence review.",
+      "when": "February–May 2027, planned",
+      "title": "Map the curriculum and review the framework",
+      "detail": "Use a follow-up mapping session, individual consultations and written feedback to refine the sequence. A final one-hour faculty review will inform the curriculum framework by the end of spring.",
       "area": "Curriculum",
       "state": "Planned",
       "sourceIds": [
-        "curriculum"
+        "group-scope",
+        "curriculum",
+        "faculty-meeting"
       ]
     },
     {
       "id": "fees",
-      "when": "Spring 2027, deadline to confirm",
-      "title": "Work through the initial fee proposal cycle",
-      "detail": "Confirm exact campus and UCOP submission dates for the AY 2027–28 cycle with the Budget Office.",
+      "when": "Fee cycle to confirm",
+      "title": "Establish the first fee proposal calendar",
+      "detail": "Verify the applicable cycle and campus and UCOP deadlines for a Fall 2028 start. The earlier spring scenario used a different academic year.",
       "area": "Operations",
       "state": "Planned",
       "sourceIds": [
+        "fall-guidance",
         "coordination",
         "checklist"
       ]
@@ -478,101 +522,82 @@
     },
     {
       "id": "intake",
-      "when": "Spring 2028, under exploration",
-      "title": "Possible first intake",
-      "detail": "Requires remaining approvals, Graduate Council approval of a spring first admit term, and a feasible admissions and course schedule.",
+      "when": "Fall 2028, working target",
+      "title": "First cohort could begin",
+      "detail": "The first admit term depends on final approvals, accreditation requirements, course availability, systems and financial aid readiness. Application dates are still open.",
       "area": "Operations",
       "state": "Planned",
       "sourceIds": [
-        "admissions",
-        "coordination"
+        "fall-guidance",
+        "coordination",
+        "screening",
+        "curriculum"
       ]
     }
   ],
   "people": [
     {
-      "name": "Michelle D. Young",
-      "role": "BSE leadership",
-      "focus": "Executive direction and school-level launch decisions.",
+      "name": "School leadership",
+      "role": "Dean’s office",
+      "focus": "Sets school priorities and reviews resource needs for launch.",
       "group": "BSE",
-      "assignment": "Leadership role"
+      "assignment": "School-level decisions"
     },
     {
-      "name": "Glynda Hull",
-      "role": "Academic planning",
-      "focus": "Curriculum, faculty engagement, and academic program development.",
+      "name": "Academic planning",
+      "role": "Faculty leadership",
+      "focus": "Guides the curriculum discussion and invites contributions from across BSE.",
       "group": "BSE",
-      "assignment": "Current planning role"
+      "assignment": "Curriculum and faculty engagement"
     },
     {
-      "name": "José Ramón Lizárraga",
-      "role": "BSE coordination",
-      "focus": "Coordinate working materials, campus planning, and dashboard updates.",
+      "name": "Program coordination",
+      "role": "MInD planning team",
+      "focus": "Prepares faculty materials, coordinates campus planning and updates the dashboard.",
       "group": "BSE",
-      "assignment": "Current coordination role"
+      "assignment": "Launch coordination"
     },
     {
-      "name": "Chris Stawski",
+      "name": "Faculty curriculum working group",
+      "role": "Five BSE faculty members",
+      "focus": "Refine learning goals and map how students build from coursework to the internship and capstone.",
+      "group": "BSE",
+      "assignment": "Curriculum planning, January–May 2027"
+    },
+    {
+      "name": "New Academic Ventures",
       "role": "NAV-B",
-      "focus": "Approval updates and connection to launch planning partners.",
+      "focus": "Tracks UCOP review and connects the school with campus partners.",
       "group": "Campus partners",
-      "assignment": "Current coordination contact"
+      "assignment": "Approval coordination"
     },
     {
-      "name": "Hannah Bloom",
-      "role": "Graduate Division",
-      "focus": "Launch checklist, policy coordination, and first-term planning.",
+      "name": "Graduate Division",
+      "role": "Graduate policy and admissions",
+      "focus": "Advises on the launch checklist, first admit term, application calendar and setup.",
       "group": "Campus partners",
-      "assignment": "Current coordination contact"
+      "assignment": "Admissions planning"
     },
     {
-      "name": "Shelley Kim",
-      "role": "Graduate admissions",
-      "focus": "Admissions feasibility and application calendar.",
+      "name": "Office of the Registrar",
+      "role": "Student systems",
+      "focus": "Coordinates program setup across campus systems and identifies steps that depend on final approval.",
       "group": "Campus partners",
-      "assignment": "Current coordination contact"
+      "assignment": "Systems planning"
     },
     {
-      "name": "Doug Au",
-      "role": "Office of the Registrar",
-      "focus": "Program systems setup and cross-office coordination.",
+      "name": "Financial Aid and Scholarships Office",
+      "role": "FASO",
+      "focus": "Advises on the launch calendar, enrollment options and financial aid arrangements.",
       "group": "Campus partners",
-      "assignment": "Current coordination contact"
+      "assignment": "Financial aid planning"
     },
     {
-      "name": "Krystina Lui",
-      "role": "Financial Aid and Scholarships Office",
-      "focus": "Financial aid review and enrollment-pattern coordination.",
-      "group": "Campus partners",
-      "assignment": "Added to the launch thread"
-    },
-    {
-      "name": "Jeret Lemontt",
-      "role": "Launch coordination partner",
-      "focus": "Included in the campus planning thread; task ownership to confirm at kickoff.",
-      "group": "Campus partners",
-      "assignment": "Scope to confirm"
-    },
-    {
-      "name": "Susan Cass",
-      "role": "Launch coordination partner",
-      "focus": "Included for launch and systems planning; specific responsibilities to confirm.",
-      "group": "Campus partners",
-      "assignment": "Scope to confirm"
-    },
-    {
-      "name": "Justin Selph",
-      "role": "Launch coordination partner",
-      "focus": "Included in the campus planning thread; specific responsibilities to confirm.",
-      "group": "Campus partners",
-      "assignment": "Scope to confirm"
-    },
-    {
-      "name": "Thomas Baza",
-      "role": "Budget Office consultation",
-      "focus": "Recommended contact for the fee proposal cycle and deadlines.",
+      "name": "Budget Office",
+      "role": "Program fees",
+      "focus": "Consult on the proposal cycle and submission deadlines for a Fall 2028 start.",
       "group": "Additional consultation",
-      "assignment": "Recommended consultation"
+      "assignment": "Consultation proposed"
     }
   ],
   "tasks": [
@@ -623,12 +648,13 @@
       "status": "Underway",
       "owner": "To confirm",
       "detail": "Update FASO with any changes (e.g. to fees, program structure, budget, etc.) after program has received approval. It is important to keep FASO updated in regards to any changes to student fees or enrollment patterns in order to ensure timely and accurate aid disbursement.",
-      "update": "Financial aid coordination has begun. The initial questionnaire is documented; updated launch details and subsequent review remain open.",
-      "next": "Confirm the enrollment pattern and first-term assumptions with FASO.",
+      "update": "FASO has the initial questionnaire and has advised BSE on launch timing. Review of fees, aid eligibility and enrollment patterns remains open.",
+      "next": "Send FASO the updated fees, enrollment options and course schedule as they are confirmed.",
       "dependency": "",
       "sourceIds": [
         "checklist",
-        "coordination"
+        "faso",
+        "fall-guidance"
       ]
     },
     {
@@ -697,12 +723,13 @@
       "status": "Underway",
       "owner": "To confirm",
       "detail": "Reach out to the admissions team to discuss the admissions process and program application.",
-      "update": "Admissions partners are included in launch coordination. The application timeline and setup meeting remain to be agreed.",
-      "next": "Agree on the first admit term and the application setup calendar.",
+      "update": "Graduate Division has been included in planning. Fall 2028 is the working target. The application calendar remains open.",
+      "next": "Confirm the first term with campus partners and work backward to set application dates.",
       "dependency": "",
       "sourceIds": [
         "checklist",
-        "coordination"
+        "coordination",
+        "fall-guidance"
       ]
     },
     {
@@ -770,12 +797,13 @@
       "status": "To confirm",
       "owner": "To confirm",
       "detail": "Each fall, FP&A will send programs the SSGPDP Fee Proposal Template for programs to submit their fee proposals for the following academic year. The first template is due the year before students matriculate and every year thereafter. SSGPDPs must solicit feedback from students and faculty at least every two years as part of the annual fee submission (you will also see this item listed in the \"Annually\" section below).",
-      "update": "The December 1 update flags the AY 2027–28 fee cycle for a possible Spring 2028 start. A Spring 2027 UCOP deadline was suggested, not confirmed.",
-      "next": "Confirm campus and UCOP submission deadlines with the Budget Office before assigning a due date.",
+      "update": "The initial fee submission needs to align with the Fall 2028 working target. The earlier estimate covered a potential spring start.",
+      "next": "Confirm the first cycle and submission dates with the Budget Office. Track recurring proposals separately.",
       "dependency": "",
       "sourceIds": [
         "checklist",
-        "coordination"
+        "coordination",
+        "fall-guidance"
       ]
     },
     {
@@ -1235,7 +1263,7 @@
       "area": "Approvals",
       "partner": "UCOP; BSE and NAV-B follow-up",
       "phase": "Current planning",
-      "timing": "New year 2027 estimate",
+      "timing": "Early 2027, estimate",
       "status": "Pending approval",
       "owner": "UCOP; BSE and NAV-B follow-up",
       "detail": "Await formal provost and presidential approval. The current estimate is not a promised approval date.",
@@ -1256,11 +1284,12 @@
       "timing": "Before the application calendar is finalized",
       "status": "Pending approval",
       "owner": "BSE and Graduate Division",
-      "detail": "Spring 2028 is an explored option. Graduate Council approval of a spring first admit term is still needed.",
-      "update": "Spring 2028 is an explored option. Graduate Council approval of a spring first admit term is still needed.",
-      "next": "Agree on the term, validate the curriculum sequence, and establish the Graduate Council route.",
+      "detail": "Fall 2028 is the earliest term FASO can currently support. Final approval and the application calendar remain open.",
+      "update": "BSE adopted Fall 2028 as the working target on December 3. Spring 2028 would require Graduate Council approval and confirmation that Financial Aid and other campus partners could accommodate it.",
+      "next": "Confirm the first admit term and application timeline with Graduate Division, the Registrar and FASO.",
       "dependency": "Final approval and campus confirmation govern activation and first-cohort dates.",
       "sourceIds": [
+        "fall-guidance",
         "admissions",
         "coordination",
         "curriculum"
@@ -1271,17 +1300,19 @@
       "origin": "Program priorities",
       "title": "Convene launch planning partners",
       "area": "Coordination",
-      "partner": "José, with BSE and campus partners",
+      "partner": "BSE and campus partners",
       "phase": "Current planning",
       "timing": "Before winter break, requested",
       "status": "Underway",
-      "owner": "José, with BSE and campus partners",
-      "detail": "A planning meeting has been requested. The meeting date and the full responsibility map remain to be agreed.",
-      "update": "A planning meeting has been requested. The meeting date and the full responsibility map remain to be agreed.",
-      "next": "Coordinate availability and circulate the current proposal, enrollment assumptions, and launch checklist.",
+      "owner": "BSE and campus partners",
+      "detail": "BSE has asked campus partners to meet about admissions and systems setup. The meeting date is open.",
+      "update": "The requested systems meeting is separate from the January 29 faculty discussion. Graduate Division, the Registrar and FASO are part of the launch conversation.",
+      "next": "Share the proposal, enrollment scenarios and launch checklist. Agree on responsibilities and deadlines for Fall 2028 planning.",
       "dependency": "",
       "sourceIds": [
-        "coordination"
+        "coordination",
+        "fall-guidance",
+        "faculty-meeting"
       ]
     },
     {
@@ -1291,14 +1322,15 @@
       "area": "Funding",
       "partner": "BSE and Budget Office",
       "phase": "Current planning",
-      "timing": "AY 2027–28 cycle; deadline to confirm",
+      "timing": "Fall 2028 planning cycle to verify",
       "status": "To confirm",
       "owner": "BSE and Budget Office",
-      "detail": "A possible Spring 2028 launch may require a fee proposal in the AY 2027–28 cycle. Exact campus and UCOP dates require confirmation.",
-      "update": "A possible Spring 2028 launch may require a fee proposal in the AY 2027–28 cycle. Exact campus and UCOP dates require confirmation.",
-      "next": "Consult the Budget Office and distinguish internal submission from UCOP review deadlines.",
+      "detail": "Confirm which fee cycle applies to a Fall 2028 start and when BSE needs to submit its proposal.",
+      "update": "The earlier 2027–28 fee estimate was tied to a possible spring start. The Budget Office has yet to confirm the applicable cycle and deadlines for fall entry.",
+      "next": "Ask the Budget Office for the first applicable proposal template and separate campus and UCOP deadlines.",
       "dependency": "",
       "sourceIds": [
+        "fall-guidance",
         "coordination",
         "checklist"
       ]
@@ -1306,19 +1338,20 @@
     {
       "id": "program-curriculum",
       "origin": "Program priorities",
-      "title": "Prepare the faculty curriculum design phase",
+      "title": "Prepare for the first faculty session",
       "area": "Curriculum",
-      "partner": "Glynda and José, with faculty contributors",
+      "partner": "BSE planning team and faculty working group",
       "phase": "Current planning",
-      "timing": "December outreach; January 21–February 4 sessions proposed",
-      "status": "Proposed",
-      "owner": "Glynda and José, with faculty contributors",
-      "detail": "The curriculum working plan proposes two 90-minute sessions, broader faculty participation, cluster presentations, and possible co-teaching. The December 2 discussion moves collective work to January and early February.",
-      "update": "December faculty convening is deferred. Seek interest and availability before December 18 for two 90-minute sessions within January 21–February 4. Planning support and exact meeting dates remain to be confirmed.",
-      "next": "Confirm the outreach group and planning support with BSE leadership, circulate an availability poll, and prepare outcomes, course briefs, the curriculum map, and session agendas.",
-      "dependency": "Confirm planning funds before including compensation terms in invitations. Faculty interest does not establish a teaching assignment.",
+      "timing": "January 29, 2027 (90 minutes)",
+      "status": "Underway",
+      "owner": "BSE planning team and faculty working group",
+      "detail": "Send the working group the proposed learning goals, course briefs and curriculum map for review in early January.",
+      "update": "Five faculty members have agreed to help develop the framework. The first meeting is scheduled for January 29. Faculty will set the date for a second mapping session when they meet.",
+      "next": "Ask faculty to identify gaps in the sequence and show where students will apply each outcome in the internship and capstone.",
+      "dependency": "Course development and teaching require separate agreements.",
       "sourceIds": [
-        "planning-dec2",
+        "faculty-meeting",
+        "group-scope",
         "curriculum"
       ]
     },
@@ -1333,11 +1366,12 @@
       "status": "Confirmed",
       "owner": "BSE",
       "detail": "Submission is documented by a receipt and FASO follow-up. Further review of fees and enrollment structure remains open.",
-      "update": "Submission is documented by a receipt and FASO follow-up. Further review of fees and enrollment structure remains open.",
+      "update": "FASO received the questionnaire in September and provided timing guidance on December 3. Fee and enrollment review is still open.",
       "next": "Keep FASO informed as the launch term and program structure are finalized.",
       "dependency": "",
       "sourceIds": [
-        "faso"
+        "faso",
+        "fall-guidance"
       ]
     },
     {
@@ -1386,12 +1420,13 @@
       "timing": "Before admissions and course scheduling are finalized",
       "status": "To confirm",
       "owner": "BSE, Graduate Division, and FASO",
-      "detail": "The curriculum working plan carries forward full-time and part-time patterns. Opening both with the first cohort remains an operational decision.",
-      "update": "The curriculum working plan carries forward full-time and part-time patterns. Opening both with the first cohort remains an operational decision.",
-      "next": "Check course availability, a possible spring-entry summer workload, and financial aid implications.",
+      "detail": "The fall-entry plan includes 12-month and 24-month options. BSE still needs to determine which pathways to offer at launch.",
+      "update": "For full-time fall entry the proposed sequence is 9 units in fall, 12 in spring and 9 in summer. The 24-month option also requires summer offerings. The first cohort’s options remain open.",
+      "next": "Check course coverage, summer availability, internship placements and financial aid for each pathway.",
       "dependency": "Final approval and campus confirmation govern activation and first-cohort dates.",
       "sourceIds": [
         "curriculum",
+        "fall-guidance",
         "admissions"
       ]
     },
@@ -1407,12 +1442,14 @@
       "owner": "To confirm",
       "detail": "Prepare a general overview of the funding model and startup and operating needs, informed by the existing budget and updated launch assumptions.",
       "update": "A general financial overview is available on the dashboard. Budget assumptions and funding arrangements need review.",
-      "next": "Review the financial overview with BSE leadership and budget partners.",
+      "next": "Review enrollment, staffing and development costs with budget partners for the Fall 2028 target.",
       "dependency": "Launch timing, enrollment assumptions, and staffing plans inform the financial overview.",
       "sourceIds": [
         "funding-planning",
         "proposal",
-        "coordination"
+        "coordination",
+        "fall-guidance",
+        "group-scope"
       ]
     },
     {
@@ -1435,6 +1472,34 @@
     }
   ],
   "sources": [
+    {
+      "id": "faculty-meeting",
+      "title": "Curriculum working group and first meeting",
+      "date": "December 4–11, 2026",
+      "kind": "Faculty correspondence",
+      "note": "Five faculty members agreed to participate. The group will receive materials before the January 29 meeting and arrange its next session at that meeting."
+    },
+    {
+      "id": "faculty-update",
+      "title": "BSE faculty update on MInD",
+      "date": "December 11, 2026",
+      "kind": "Faculty communication draft",
+      "note": "The update describes the external reviews and Senate approvals. It welcomes broader faculty participation in curriculum development."
+    },
+    {
+      "id": "group-scope",
+      "title": "Faculty curriculum design invitations",
+      "date": "December 4, 2026",
+      "kind": "Correspondence",
+      "note": "The invitations define the group’s planning work through May 2027. Course development, teaching and workload arrangements are separate decisions."
+    },
+    {
+      "id": "fall-guidance",
+      "title": "Financial aid guidance and BSE response",
+      "date": "December 3, 2026",
+      "kind": "Launch correspondence",
+      "note": "Financial Aid identified Fall 2028 as the earliest term it could support at this stage. BSE adopted it as the working target, subject to remaining approvals and campus readiness."
+    },
     {
       "id": "coordination",
       "title": "Launch coordination update",
@@ -1468,7 +1533,7 @@
       "title": "Faculty outreach and curriculum planning check-in",
       "date": "December 2, 2026",
       "kind": "Planning discussion",
-      "note": "December is for preparation and faculty outreach. The proposed window for two 90-minute sessions is January 21–February 4, with interest and availability sought before December 18. Planning support, participation, and exact dates remain to be confirmed."
+      "note": "The early plan proposed December outreach and two winter design sessions. The December 11 scheduling update set the first meeting and left the follow-up date open."
     },
     {
       "id": "ccga",
@@ -1482,7 +1547,7 @@
       "title": "Launch and admissions timing discussion",
       "date": "September 11–22, 2026",
       "kind": "Correspondence",
-      "note": "Spring 2028 was explored with Graduate Division. A spring first admit term needs Graduate Council approval; the application calendar remains open."
+      "note": "Graduate Division explored Spring 2028 as an option requiring Graduate Council approval. The December financial aid guidance moved the working target to Fall 2028."
     },
     {
       "id": "checklist",
@@ -1494,9 +1559,9 @@
     {
       "id": "curriculum",
       "title": "Curriculum and Faculty Participation",
-      "date": "Revised November 24, 2026",
+      "date": "November 24 and December 16, 2026",
       "kind": "Working plan",
-      "note": "The most recent curriculum working plan proposes January collective design work, spring review, and summer development. Participation and teaching arrangements remain to be confirmed."
+      "note": "The revised plan identifies the working group’s scope, the proposed learning outcomes, the fall-entry course sequence and options for wider faculty participation."
     },
     {
       "id": "proposal",
@@ -1542,6 +1607,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-16",
+      "title": "Fall 2028 planning target and January 29 curriculum meeting",
+      "detail": "Updated the first-term, fee and aid assumptions. Recorded five faculty commitments and the January meeting. The public coordination map now lists offices and roles."
+    },
     {
       "date": "2026-12-02",
       "title": "General budget and funding overview",

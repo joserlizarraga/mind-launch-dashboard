@@ -1,6 +1,6 @@
 # MInD launch dashboard
 
-A public planning summary for the Master of Instructional Design at the UC Berkeley School of Education. Initial snapshot: December 1, 2026. Last revised: December 2, 2026. Maintained by José Ramón Lizárraga.
+A public planning summary for the Master of Instructional Design at the UC Berkeley School of Education. Initial snapshot: December 1, 2026. Last revised: December 16, 2026. Maintained by José Ramón Lizárraga.
 
 The site includes approval milestones, proposed next steps, a general budget and funding overview, a filterable launch checklist, a coordination map, and source notes. It uses the supplied Berkeley and MInD branding. It has no build step, external JavaScript dependencies, tracking, or credentials.
 
@@ -43,4 +43,4 @@ Original source access permissions are unchanged. The separate source register i
 
 Open `docs/index.html` directly in a browser, or serve `docs/` with any static web server. Navigation, filtering, detail dialogs, downloads, and the print summary work without an application server. Keyboard navigation supports the section tabs, and task details use a native dialog.
 
-The dashboard is a development summary, not an admissions application page. Spring 2028 remains an explored first intake, subject to the remaining approvals and operational planning.
+The dashboard is a development summary, not an admissions application page. BSE is planning for Fall 2028, subject to remaining approvals and campus readiness. The first admit term and application dates are still open.
